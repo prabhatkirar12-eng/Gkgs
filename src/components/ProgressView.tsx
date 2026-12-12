@@ -20,6 +20,7 @@ import { ClayToggle } from './ClayToggle';
 import { GoogleMarkIcon } from './TopBar';
 import { getSubjectTheme } from '../utils/subjectTheme';
 import { simplifyHindiText } from '../utils/easyHindi';
+import type { EffectiveDeviceLayout } from '../utils/readingLayout';
 
 interface ProgressViewProps {
   manifest: LectureManifestEntry[];
@@ -34,6 +35,7 @@ interface ProgressViewProps {
   onToggleComplete: (lectureNumber: number, completed: boolean) => void;
   onResetProgress: () => void;
   onOpenAskAi: (preset?: string) => void;
+  effectiveLayout: EffectiveDeviceLayout;
 }
 
 const SUBJECT_ORDER: SubjectCategory[] = [
@@ -58,7 +60,9 @@ export function ProgressView({
   onToggleComplete,
   onResetProgress,
   onOpenAskAi,
+  effectiveLayout,
 }: ProgressViewProps) {
+  const isAndroid = effectiveLayout === 'android';
   const [confirmReset, setConfirmReset] = useState(false);
 
   const completedSet = new Set(progress.completedLectures);
@@ -76,27 +80,34 @@ export function ProgressView({
   const correctPyqs = attemptValues.filter((a) => a.isCorrect).length;
 
   return (
-    <main className="max-w-[1280px] mx-auto px-4 sm:px-8 py-8 sm:py-10 space-y-8">
+    <main
+      className={`mx-auto space-y-6 ${
+        isAndroid
+          ? 'max-w-[460px] px-3.5 py-5'
+          : 'max-w-[1280px] px-4 sm:px-8 py-8 sm:py-10 space-y-8'
+      }`}
+    >
       {/* Top Progress Summary & Multi-User Account Sync */}
       <motion.section
         initial={{ opacity: 0, y: 16 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.4 }}
-        className="clay-surface p-6 sm:p-8 space-y-6"
+        className="clay-surface p-5 sm:p-8 space-y-6"
       >
-        <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
-          <div className="flex items-center gap-5">
-            <motion.div
-              whileHover={{ rotate: [-3, 3, 0], scale: 1.06 }}
-              className="w-20 h-20 rounded-2xl overflow-hidden shrink-0 clay-inset p-1"
-            >
+        <div
+          className={`flex flex-col justify-between gap-5 ${
+            isAndroid ? '' : 'md:flex-row md:items-center'
+          }`}
+        >
+          <div className="flex items-center gap-4">
+            <div className="w-16 h-16 sm:w-20 sm:h-20 flat-illustration-frame overflow-hidden shrink-0 p-1.5">
               <img
-                src="/src/assets/images/clay_progress_trophy_1796964083377.jpg"
+                src="/assets/flat/progress-trophy-flat.png"
                 alt="पढ़ाई प्रगति ट्रॉफी"
                 referrerPolicy="no-referrer"
-                className="w-full h-full object-cover rounded-xl"
+                className="w-full h-full object-contain"
               />
-            </motion.div>
+            </div>
             <div className="space-y-1">
               <h1 className="font-hindi text-2xl sm:text-3xl font-extrabold text-[#25151E]">
                 मेरी पढ़ाई और PYQ प्रगति
@@ -228,7 +239,11 @@ export function ProgressView({
         </div>
 
         {/* Summary Metrics & Bar */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 pt-2 border-t border-[#E6CFD7]">
+        <div
+          className={`grid gap-5 pt-2 border-t border-[#E6CFD7] ${
+            isAndroid ? 'grid-cols-2' : 'grid-cols-2 lg:grid-cols-4'
+          }`}
+        >
           <div>
             <p className="font-hindi text-xs font-semibold text-[#6E4A5C]">पूरे हुए लेक्चर</p>
             <p className="text-2xl font-extrabold text-[#25151E] font-mono-num mt-1">
@@ -273,7 +288,11 @@ export function ProgressView({
       </motion.section>
 
       {/* Multi-Colored Subject Breakdown */}
-      <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <section
+        className={`grid gap-4 ${
+          isAndroid ? 'grid-cols-1' : 'grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5'
+        }`}
+      >
         {SUBJECT_ORDER.map((subject, idx) => {
           const theme = getSubjectTheme(subject);
           const items = manifest.filter((m) => m.subject === subject);

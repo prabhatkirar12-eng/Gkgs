@@ -3,16 +3,20 @@ import type { LectureDeck } from '../types/lecture';
 export const TOTAL_COURSE_LECTURES = 34;
 
 export const OFFLINE_IMAGE_URLS: string[] = [
-  '/src/assets/images/clay_hero_academy_1796964081760.jpg',
-  '/src/assets/images/clay_india_compass_1796964081888.jpg',
-  '/src/assets/images/clay_progress_trophy_1796964083377.jpg',
-  '/src/assets/images/clay_science_atom_1796964083597.jpg',
-  '/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg',
-  '/src/assets/images/geo_india_himalayas_plateaus_1796984925328.jpg',
-  '/src/assets/images/geo_india_rivers_basins_1796984925555.jpg',
-  '/src/assets/images/geo_india_soils_monsoon_1796984926038.jpg',
-  '/src/assets/images/geo_india_transport_census_1796984927678.jpg',
-  '/src/assets/images/geo_world_winds_latitudes_1796984925009.jpg',
+  '/assets/flat/hero-study-flat.png',
+  '/assets/flat/progress-trophy-flat.png',
+  '/assets/flat/subject-polity-flat.png',
+  '/assets/flat/subject-geography-flat.png',
+  '/assets/flat/subject-history-flat.png',
+  '/assets/flat/subject-economics-flat.png',
+  '/assets/flat/subject-static-gk-flat.png',
+  '/assets/flat/subject-science-flat.png',
+  '/assets/flat/geo-earth-layers-flat.png',
+  '/assets/flat/geo-india-himalayas-flat.png',
+  '/assets/flat/geo-india-rivers-flat.png',
+  '/assets/flat/geo-india-soils-flat.png',
+  '/assets/flat/geo-india-transport-flat.png',
+  '/assets/flat/geo-world-winds-flat.png',
 ];
 
 export type InstallPlatformMode =

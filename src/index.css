@@ -18,6 +18,8 @@
   --accent-amber: #9A4A0D;
   --shadow-light: rgba(255, 255, 255, 0.92);
   --shadow-dark: rgba(154, 114, 128, 0.22);
+  --reader-scale: 1;
+  --reader-lh: 1.72;
 }
 
 @layer base {
@@ -39,7 +41,19 @@
 
 .font-hindi {
   font-family: 'Noto Sans Devanagari', 'Plus Jakarta Sans', system-ui, sans-serif;
-  line-height: 1.72;
+  line-height: var(--reader-lh, 1.72);
+}
+
+.reader-point-text {
+  font-family: 'Noto Sans Devanagari', 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: calc(0.95rem * var(--reader-scale, 1));
+  line-height: var(--reader-lh, 1.74);
+}
+
+.flat-illustration-frame {
+  background: #FFFFFF;
+  border: 1px solid var(--theme-border, #E8CED6);
+  border-radius: 22px;
 }
 
 .font-mono-num {

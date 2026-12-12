@@ -78,7 +78,7 @@ define(['./workbox-cd5fc262'], (function (workbox) { 'use strict';
    */
   workbox.precacheAndRoute([{
     "url": "index.html",
-    "revision": "0.kvn3oqoji"
+    "revision": "0.vc3u80f4oog"
   }], {});
   workbox.cleanupOutdatedCaches();
   workbox.registerRoute(new workbox.NavigationRoute(workbox.createHandlerBoundToURL("index.html"), {
@@ -114,7 +114,7 @@ define(['./workbox-cd5fc262'], (function (workbox) { 'use strict';
   }), 'GET');
   workbox.registerRoute(({
     url
-  }) => url.pathname.startsWith("/src/assets/"), new workbox.CacheFirst({
+  }) => url.pathname.startsWith("/assets/flat/") || url.pathname.startsWith("/src/assets/"), new workbox.CacheFirst({
     "cacheName": "parmar-study-images",
     plugins: [new workbox.ExpirationPlugin({
       maxEntries: 32,

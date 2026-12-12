@@ -38,7 +38,7 @@
       ],
       "keyHighlight": "कुल 6 मुख्य विषय खंड · 138 सत्यापित तथ्य · 42 विस्तृत स्लाइड्स",
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -89,7 +89,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_rivers_basins_1796984925555.jpg",
+        "imageSrc": "/assets/flat/geo-india-rivers-flat.png",
         "titleHindi": "भारत के प्रमुख नदी तंत्र एवं जल निकासी बेसिन मानचित्र (4K एटलस)",
         "focusAreaLabel": "India Drainage & Basins",
         "captionHindi": "सिंधु-पंचनद (झेलम, चिनाब, रावी, ब्यास, सतलुज), गंगा-यमुना व सहायक नदियाँ, सांगपो-ब्रह्मपुत्र तथा प्रायद्वीपीय नर्मदा-गोदावरी-कृष्णा-कावेरी।",
@@ -164,7 +164,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_world_winds_latitudes_1796984925009.jpg",
+        "imageSrc": "/assets/flat/geo-world-winds-flat.png",
         "titleHindi": "विश्व मानचित्र — अक्षांश, देशांतर, ताप कटिबंध एवं पवन प्रणाली (4K एटलस)",
         "focusAreaLabel": "World Atlas",
         "captionHindi": "0° भूमध्य रेखा, 23.5° कर्क/मकर रेखा, 0° ग्रीनविच, 180° अंतर्राष्ट्रीय तिथि रेखा तथा व्यापारिक, पछुआ व ध्रुवीय पवनों का वास्तविक मानचित्र।",
@@ -238,7 +238,7 @@
       ],
       "keyHighlight": "जियोइड आकार · अक्षीय झुकाव = 23.5° · कक्षीय तल से कोण = 66.5°",
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_world_winds_latitudes_1796984925009.jpg",
+        "imageSrc": "/assets/flat/geo-world-winds-flat.png",
         "titleHindi": "विश्व मानचित्र — अक्षांश, देशांतर, ताप कटिबंध एवं पवन प्रणाली (4K एटलस)",
         "focusAreaLabel": "World Atlas",
         "captionHindi": "0° भूमध्य रेखा, 23.5° कर्क/मकर रेखा, 0° ग्रीनविच, 180° अंतर्राष्ट्रीय तिथि रेखा तथा व्यापारिक, पछुआ व ध्रुवीय पवनों का वास्तविक मानचित्र।",
@@ -326,7 +326,7 @@
       ],
       "asrNote": "जून अयनांत में सर्वाधिक दिन-प्रकाश वाले अक्षांश पर व्याख्यान के अंत में वक्ता ने स्पष्ट संशोधन करते हुए 23.5°N के स्थान पर '66.5°N' (और दिसम्बर में 66.5°S) को सटीक उत्तर बताया है।",
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_world_winds_latitudes_1796984925009.jpg",
+        "imageSrc": "/assets/flat/geo-world-winds-flat.png",
         "titleHindi": "विश्व मानचित्र — अक्षांश, देशांतर, ताप कटिबंध एवं पवन प्रणाली (4K एटलस)",
         "focusAreaLabel": "World Atlas",
         "captionHindi": "0° भूमध्य रेखा, 23.5° कर्क/मकर रेखा, 0° ग्रीनविच, 180° अंतर्राष्ट्रीय तिथि रेखा तथा व्यापारिक, पछुआ व ध्रुवीय पवनों का वास्तविक मानचित्र।",
@@ -413,7 +413,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_world_winds_latitudes_1796984925009.jpg",
+        "imageSrc": "/assets/flat/geo-world-winds-flat.png",
         "titleHindi": "विश्व मानचित्र — अक्षांश, देशांतर, ताप कटिबंध एवं पवन प्रणाली (4K एटलस)",
         "focusAreaLabel": "World Atlas",
         "captionHindi": "0° भूमध्य रेखा, 23.5° कर्क/मकर रेखा, 0° ग्रीनविच, 180° अंतर्राष्ट्रीय तिथि रेखा तथा व्यापारिक, पछुआ व ध्रुवीय पवनों का वास्तविक मानचित्र।",
@@ -474,7 +474,7 @@
       ],
       "keyHighlight": "360° = 24 घंटे -> 15° = 1 घंटा -> 1° = 4 मिनट · IST (82.5°E) = GMT + 5:30 घंटे · राज्य = MOUCA",
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_world_winds_latitudes_1796984925009.jpg",
+        "imageSrc": "/assets/flat/geo-world-winds-flat.png",
         "titleHindi": "विश्व मानचित्र — अक्षांश, देशांतर, ताप कटिबंध एवं पवन प्रणाली (4K एटलस)",
         "focusAreaLabel": "World Atlas",
         "captionHindi": "0° भूमध्य रेखा, 23.5° कर्क/मकर रेखा, 0° ग्रीनविच, 180° अंतर्राष्ट्रीय तिथि रेखा तथा व्यापारिक, पछुआ व ध्रुवीय पवनों का वास्तविक मानचित्र।",
@@ -576,7 +576,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_world_winds_latitudes_1796984925009.jpg",
+        "imageSrc": "/assets/flat/geo-world-winds-flat.png",
         "titleHindi": "विश्व मानचित्र — अक्षांश, देशांतर, ताप कटिबंध एवं पवन प्रणाली (4K एटलस)",
         "focusAreaLabel": "World Atlas",
         "captionHindi": "0° भूमध्य रेखा, 23.5° कर्क/मकर रेखा, 0° ग्रीनविच, 180° अंतर्राष्ट्रीय तिथि रेखा तथा व्यापारिक, पछुआ व ध्रुवीय पवनों का वास्तविक मानचित्र।",
@@ -644,7 +644,7 @@
       ],
       "keyHighlight": "उत्तर–दक्षिण: 3,214 किमी · पूर्व–पश्चिम: 2,933 किमी · स्थानीय समय अंतर: ~2 घंटे (30° देशांतर)",
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_himalayas_plateaus_1796984925328.jpg",
+        "imageSrc": "/assets/flat/geo-india-himalayas-flat.png",
         "titleHindi": "भारत का भौतिक मानचित्र — हिमालय, दर्रे, पठार, घाट एवं द्वीप समूह (4K एटलस)",
         "focusAreaLabel": "India Physical Relief",
         "captionHindi": "ट्रांस-हिमालय (काराकोरम-लद्दाख-जास्कर), महान-लघु-शिवालिक हिमालय, प्रमुख दर्रे, अरावली, विंध्य-सतपुड़ा, दक्कन पठार व द्वीप समूह।",
@@ -746,7 +746,7 @@
       },
       "asrNote": "तटरेखा के अद्यतन आँकड़े हेतु प्रतिलेख में '1198 किमी' मुद्रित है (पूर्व 7,516 किमी की तुलना में बढ़ा हुआ अद्यतन आँकड़ा ~11,098 किमी है, जिसमें शून्य अंकित होने से चूक हुई); अंडमान–निकोबार की लंबाई के लिए '383' अंशतः प्रतिलेखित हुआ है।",
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_transport_census_1796984927678.jpg",
+        "imageSrc": "/assets/flat/geo-india-transport-flat.png",
         "titleHindi": "भारत के राष्ट्रीय राजमार्ग, रेलवे जोन, जलमार्ग एवं जनगणना मानचित्र (4K एटलस)",
         "focusAreaLabel": "Transport, Ports & Census",
         "captionHindi": "स्वर्णिम चतुर्भुज (दिल्ली–मुंबई–चेन्नई–कोलकाता), उत्तर-दक्षिण व पूर्व-पश्चिम गलियारे, NW-1/NW-2, 13 प्रमुख बंदरगाह और जनसंख्या घनत्व।",
@@ -838,7 +838,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_transport_census_1796984927678.jpg",
+        "imageSrc": "/assets/flat/geo-india-transport-flat.png",
         "titleHindi": "भारत के राष्ट्रीय राजमार्ग, रेलवे जोन, जलमार्ग एवं जनगणना मानचित्र (4K एटलस)",
         "focusAreaLabel": "Transport, Ports & Census",
         "captionHindi": "स्वर्णिम चतुर्भुज (दिल्ली–मुंबई–चेन्नई–कोलकाता), उत्तर-दक्षिण व पूर्व-पश्चिम गलियारे, NW-1/NW-2, 13 प्रमुख बंदरगाह और जनसंख्या घनत्व।",
@@ -928,7 +928,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_transport_census_1796984927678.jpg",
+        "imageSrc": "/assets/flat/geo-india-transport-flat.png",
         "titleHindi": "भारत के राष्ट्रीय राजमार्ग, रेलवे जोन, जलमार्ग एवं जनगणना मानचित्र (4K एटलस)",
         "focusAreaLabel": "Transport, Ports & Census",
         "captionHindi": "स्वर्णिम चतुर्भुज (दिल्ली–मुंबई–चेन्नई–कोलकाता), उत्तर-दक्षिण व पूर्व-पश्चिम गलियारे, NW-1/NW-2, 13 प्रमुख बंदरगाह और जनसंख्या घनत्व।",
@@ -1035,7 +1035,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_himalayas_plateaus_1796984925328.jpg",
+        "imageSrc": "/assets/flat/geo-india-himalayas-flat.png",
         "titleHindi": "भारत का भौतिक मानचित्र — हिमालय, दर्रे, पठार, घाट एवं द्वीप समूह (4K एटलस)",
         "focusAreaLabel": "India Physical Relief",
         "captionHindi": "ट्रांस-हिमालय (काराकोरम-लद्दाख-जास्कर), महान-लघु-शिवालिक हिमालय, प्रमुख दर्रे, अरावली, विंध्य-सतपुड़ा, दक्कन पठार व द्वीप समूह।",
@@ -1113,7 +1113,7 @@
       },
       "asrNote": "प्रतिलेख में थार मरुस्थल का क्षेत्रफल '170 वर्ग किमी' अंकित है, जबकि वास्तविक भौगोलिक विस्तार ~1,70,000 वर्ग किमी है।",
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_transport_census_1796984927678.jpg",
+        "imageSrc": "/assets/flat/geo-india-transport-flat.png",
         "titleHindi": "भारत के राष्ट्रीय राजमार्ग, रेलवे जोन, जलमार्ग एवं जनगणना मानचित्र (4K एटलस)",
         "focusAreaLabel": "Transport, Ports & Census",
         "captionHindi": "स्वर्णिम चतुर्भुज (दिल्ली–मुंबई–चेन्नई–कोलकाता), उत्तर-दक्षिण व पूर्व-पश्चिम गलियारे, NW-1/NW-2, 13 प्रमुख बंदरगाह और जनसंख्या घनत्व।",
@@ -1217,7 +1217,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_transport_census_1796984927678.jpg",
+        "imageSrc": "/assets/flat/geo-india-transport-flat.png",
         "titleHindi": "भारत के राष्ट्रीय राजमार्ग, रेलवे जोन, जलमार्ग एवं जनगणना मानचित्र (4K एटलस)",
         "focusAreaLabel": "Transport, Ports & Census",
         "captionHindi": "स्वर्णिम चतुर्भुज (दिल्ली–मुंबई–चेन्नई–कोलकाता), उत्तर-दक्षिण व पूर्व-पश्चिम गलियारे, NW-1/NW-2, 13 प्रमुख बंदरगाह और जनसंख्या घनत्व।",
@@ -1298,7 +1298,7 @@
       ],
       "keyHighlight": "0° (डोलड्रम/ITCZ) -> 30° (अश्व अक्षांश उच्च दाब) -> 60° (उपध्रुवीय निम्न दाब) -> 90° (ध्रुवीय उच्च दाब)",
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -1400,7 +1400,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -1463,7 +1463,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -1540,7 +1540,7 @@
         "परीक्षा तथ्य: भूमध्य रेखा 'यूरोप' से नहीं गुजरती"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_world_winds_latitudes_1796984925009.jpg",
+        "imageSrc": "/assets/flat/geo-world-winds-flat.png",
         "titleHindi": "विश्व मानचित्र — अक्षांश, देशांतर, ताप कटिबंध एवं पवन प्रणाली (4K एटलस)",
         "focusAreaLabel": "World Atlas",
         "captionHindi": "0° भूमध्य रेखा, 23.5° कर्क/मकर रेखा, 0° ग्रीनविच, 180° अंतर्राष्ट्रीय तिथि रेखा तथा व्यापारिक, पछुआ व ध्रुवीय पवनों का वास्तविक मानचित्र।",
@@ -1624,7 +1624,7 @@
         "परीक्षा तथ्य: 180° देशांतर का अनुसरण करती है तथा प्रशांत महासागर में टेढ़ी-मेढ़ी (Zig-zag) स्थित है"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_world_winds_latitudes_1796984925009.jpg",
+        "imageSrc": "/assets/flat/geo-world-winds-flat.png",
         "titleHindi": "विश्व मानचित्र — अक्षांश, देशांतर, ताप कटिबंध एवं पवन प्रणाली (4K एटलस)",
         "focusAreaLabel": "World Atlas",
         "captionHindi": "0° भूमध्य रेखा, 23.5° कर्क/मकर रेखा, 0° ग्रीनविच, 180° अंतर्राष्ट्रीय तिथि रेखा तथा व्यापारिक, पछुआ व ध्रुवीय पवनों का वास्तविक मानचित्र।",
@@ -1713,7 +1713,7 @@
         "परीक्षा तथ्य: सबसे पश्चिमी बसा बिंदु = गुहार मोता / गुहार मोती (गुजरात)"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_himalayas_plateaus_1796984925328.jpg",
+        "imageSrc": "/assets/flat/geo-india-himalayas-flat.png",
         "titleHindi": "भारत का भौतिक मानचित्र — हिमालय, दर्रे, पठार, घाट एवं द्वीप समूह (4K एटलस)",
         "focusAreaLabel": "India Physical Relief",
         "captionHindi": "ट्रांस-हिमालय (काराकोरम-लद्दाख-जास्कर), महान-लघु-शिवालिक हिमालय, प्रमुख दर्रे, अरावली, विंध्य-सतपुड़ा, दक्कन पठार व द्वीप समूह।",
@@ -1791,7 +1791,7 @@
         "परीक्षा तथ्य: मैकमोहन रेखा = भारत–चीन"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_himalayas_plateaus_1796984925328.jpg",
+        "imageSrc": "/assets/flat/geo-india-himalayas-flat.png",
         "titleHindi": "भारत का भौतिक मानचित्र — हिमालय, दर्रे, पठार, घाट एवं द्वीप समूह (4K एटलस)",
         "focusAreaLabel": "India Physical Relief",
         "captionHindi": "ट्रांस-हिमालय (काराकोरम-लद्दाख-जास्कर), महान-लघु-शिवालिक हिमालय, प्रमुख दर्रे, अरावली, विंध्य-सतपुड़ा, दक्कन पठार व द्वीप समूह।",
@@ -1888,7 +1888,7 @@
         "परीक्षा तथ्य: विंध्य पर्वत श्रेणी थार के निकट नहीं है (अरावली, कच्छ का रण व सिंधु बेसिन इसके निकट हैं)"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -1972,7 +1972,7 @@
         "परीक्षा तथ्य: ग्रहीय / स्थायी पवनें (Planetary Winds: व्यापारिक, पछुआ, ध्रुवीय पूर्वी)"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -2047,7 +2047,7 @@
         "तीनों रेखाएँ = केवल अफ्रीका"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_world_winds_latitudes_1796984925009.jpg",
+        "imageSrc": "/assets/flat/geo-world-winds-flat.png",
         "titleHindi": "विश्व मानचित्र — अक्षांश, देशांतर, ताप कटिबंध एवं पवन प्रणाली (4K एटलस)",
         "focusAreaLabel": "World Atlas",
         "captionHindi": "0° भूमध्य रेखा, 23.5° कर्क/मकर रेखा, 0° ग्रीनविच, 180° अंतर्राष्ट्रीय तिथि रेखा तथा व्यापारिक, पछुआ व ध्रुवीय पवनों का वास्तविक मानचित्र।",
@@ -2128,7 +2128,7 @@
         "4. IDL (180°): प्रशांत में टेढ़ी-मेढ़ी (पश्चिम जाने पर +1 तिथि / 1 दिन हानि)।"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_world_winds_latitudes_1796984925009.jpg",
+        "imageSrc": "/assets/flat/geo-world-winds-flat.png",
         "titleHindi": "विश्व मानचित्र — अक्षांश, देशांतर, ताप कटिबंध एवं पवन प्रणाली (4K एटलस)",
         "focusAreaLabel": "World Atlas",
         "captionHindi": "0° भूमध्य रेखा, 23.5° कर्क/मकर रेखा, 0° ग्रीनविच, 180° अंतर्राष्ट्रीय तिथि रेखा तथा व्यापारिक, पछुआ व ध्रुवीय पवनों का वास्तविक मानचित्र।",
@@ -2201,7 +2201,7 @@
         "1. भारत = उत्तर-पूर्वी गोलार्ध; अक्षांश = 8°4'N से 37°6'N; देशांतर = 68°7'E से 97°25'E; N–S = 3,214 किमी, E–W = 2,933 किमी; अरुणाचल व गुजरात में 2 घंटे समय अंतर।"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_transport_census_1796984927678.jpg",
+        "imageSrc": "/assets/flat/geo-india-transport-flat.png",
         "titleHindi": "भारत के राष्ट्रीय राजमार्ग, रेलवे जोन, जलमार्ग एवं जनगणना मानचित्र (4K एटलस)",
         "focusAreaLabel": "Transport, Ports & Census",
         "captionHindi": "स्वर्णिम चतुर्भुज (दिल्ली–मुंबई–चेन्नई–कोलकाता), उत्तर-दक्षिण व पूर्व-पश्चिम गलियारे, NW-1/NW-2, 13 प्रमुख बंदरगाह और जनसंख्या घनत्व।",
@@ -2266,7 +2266,7 @@
         "4. दर्रे: UK (नीति, माना, मुलिंग ला, मंगशा धुरा, लिपुलेख त्रिसंगम), सिक्किम (नाथुला, जलेपला), अरुणाचल (बुम ला, बोमडिला, यांग्याप, दिहांग, दीफू त्रिसंगम)।"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_himalayas_plateaus_1796984925328.jpg",
+        "imageSrc": "/assets/flat/geo-india-himalayas-flat.png",
         "titleHindi": "भारत का भौतिक मानचित्र — हिमालय, दर्रे, पठार, घाट एवं द्वीप समूह (4K एटलस)",
         "focusAreaLabel": "India Physical Relief",
         "captionHindi": "ट्रांस-हिमालय (काराकोरम-लद्दाख-जास्कर), महान-लघु-शिवालिक हिमालय, प्रमुख दर्रे, अरावली, विंध्य-सतपुड़ा, दक्कन पठार व द्वीप समूह।",
@@ -2325,7 +2325,7 @@
         "2. तटीय मैदान: पश्चिमी (कच्छ, काठियावाड़, कोंकण, कन्नड़, मालाबार — संकरा, निमग्न, पश्चगामी, प्राकृतिक बंदरगाह) बनाम पूर्वी (कोरोमंडल [तमिलनाडु, SE भारत], उत्तरी सरकार, उत्कल, वंग; चौड़ा, उद्गमित, डेल्टा, कृत्रिम बंदरगाह)।"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_transport_census_1796984927678.jpg",
+        "imageSrc": "/assets/flat/geo-india-transport-flat.png",
         "titleHindi": "भारत के राष्ट्रीय राजमार्ग, रेलवे जोन, जलमार्ग एवं जनगणना मानचित्र (4K एटलस)",
         "focusAreaLabel": "Transport, Ports & Census",
         "captionHindi": "स्वर्णिम चतुर्भुज (दिल्ली–मुंबई–चेन्नई–कोलकाता), उत्तर-दक्षिण व पूर्व-पश्चिम गलियारे, NW-1/NW-2, 13 प्रमुख बंदरगाह और जनसंख्या घनत्व।",
@@ -2393,7 +2393,7 @@
         "4. वायवीय स्थलाकृति: निक्षेपात्मक = बरखान (2 सींग), सीफ (1 सींग), परवलयिक (विपरीत सींग), अनुप्रस्थ टिब्बे (मोरेन हिमनद से)।"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -2470,7 +2470,7 @@
         "सौर किरणों का तापीय प्रभाव: उच्च अक्षांशों में किरणें तिरछी होकर बड़े क्षेत्र पर फैल जाती हैं।"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_rivers_basins_1796984925555.jpg",
+        "imageSrc": "/assets/flat/geo-india-rivers-flat.png",
         "titleHindi": "भारत के प्रमुख नदी तंत्र एवं जल निकासी बेसिन मानचित्र (4K एटलस)",
         "focusAreaLabel": "India Drainage & Basins",
         "captionHindi": "सिंधु-पंचनद (झेलम, चिनाब, रावी, ब्यास, सतलुज), गंगा-यमुना व सहायक नदियाँ, सांगपो-ब्रह्मपुत्र तथा प्रायद्वीपीय नर्मदा-गोदावरी-कृष्णा-कावेरी।",
@@ -2514,7 +2514,7 @@
         "चरण 1 — कोणीय अंतर ज्ञात करें: 82.5°E व 97.5°E का अंतर = 15°।"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_world_winds_latitudes_1796984925009.jpg",
+        "imageSrc": "/assets/flat/geo-world-winds-flat.png",
         "titleHindi": "विश्व मानचित्र — अक्षांश, देशांतर, ताप कटिबंध एवं पवन प्रणाली (4K एटलस)",
         "focusAreaLabel": "World Atlas",
         "captionHindi": "0° भूमध्य रेखा, 23.5° कर्क/मकर रेखा, 0° ग्रीनविच, 180° अंतर्राष्ट्रीय तिथि रेखा तथा व्यापारिक, पछुआ व ध्रुवीय पवनों का वास्तविक मानचित्र।",
@@ -2601,7 +2601,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_transport_census_1796984927678.jpg",
+        "imageSrc": "/assets/flat/geo-india-transport-flat.png",
         "titleHindi": "भारत के राष्ट्रीय राजमार्ग, रेलवे जोन, जलमार्ग एवं जनगणना मानचित्र (4K एटलस)",
         "focusAreaLabel": "Transport, Ports & Census",
         "captionHindi": "स्वर्णिम चतुर्भुज (दिल्ली–मुंबई–चेन्नई–कोलकाता), उत्तर-दक्षिण व पूर्व-पश्चिम गलियारे, NW-1/NW-2, 13 प्रमुख बंदरगाह और जनसंख्या घनत्व।",
@@ -2688,7 +2688,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -2775,7 +2775,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -2834,7 +2834,7 @@
         "सीमा स्मरण सूत्र: म्यांमार = अरुणा मामी (अरुणाचल, नागालैंड, मणिपुर, मिजोरम)।"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_himalayas_plateaus_1796984925328.jpg",
+        "imageSrc": "/assets/flat/geo-india-himalayas-flat.png",
         "titleHindi": "भारत का भौतिक मानचित्र — हिमालय, दर्रे, पठार, घाट एवं द्वीप समूह (4K एटलस)",
         "focusAreaLabel": "India Physical Relief",
         "captionHindi": "ट्रांस-हिमालय (काराकोरम-लद्दाख-जास्कर), महान-लघु-शिवालिक हिमालय, प्रमुख दर्रे, अरावली, विंध्य-सतपुड़ा, दक्कन पठार व द्वीप समूह।",
@@ -2928,7 +2928,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_world_winds_latitudes_1796984925009.jpg",
+        "imageSrc": "/assets/flat/geo-world-winds-flat.png",
         "titleHindi": "विश्व मानचित्र — अक्षांश, देशांतर, ताप कटिबंध एवं पवन प्रणाली (4K एटलस)",
         "focusAreaLabel": "World Atlas",
         "captionHindi": "0° भूमध्य रेखा, 23.5° कर्क/मकर रेखा, 0° ग्रीनविच, 180° अंतर्राष्ट्रीय तिथि रेखा तथा व्यापारिक, पछुआ व ध्रुवीय पवनों का वास्तविक मानचित्र।",
@@ -3015,7 +3015,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_himalayas_plateaus_1796984925328.jpg",
+        "imageSrc": "/assets/flat/geo-india-himalayas-flat.png",
         "titleHindi": "भारत का भौतिक मानचित्र — हिमालय, दर्रे, पठार, घाट एवं द्वीप समूह (4K एटलस)",
         "focusAreaLabel": "India Physical Relief",
         "captionHindi": "ट्रांस-हिमालय (काराकोरम-लद्दाख-जास्कर), महान-लघु-शिवालिक हिमालय, प्रमुख दर्रे, अरावली, विंध्य-सतपुड़ा, दक्कन पठार व द्वीप समूह।",
@@ -3073,7 +3073,7 @@
         "पुडुचेरी सर्वाधिक UT लिंगानुपात (1,037) व सबसे छोटी UT तटरेखा वाला है।"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_transport_census_1796984927678.jpg",
+        "imageSrc": "/assets/flat/geo-india-transport-flat.png",
         "titleHindi": "भारत के राष्ट्रीय राजमार्ग, रेलवे जोन, जलमार्ग एवं जनगणना मानचित्र (4K एटलस)",
         "focusAreaLabel": "Transport, Ports & Census",
         "captionHindi": "स्वर्णिम चतुर्भुज (दिल्ली–मुंबई–चेन्नई–कोलकाता), उत्तर-दक्षिण व पूर्व-पश्चिम गलियारे, NW-1/NW-2, 13 प्रमुख बंदरगाह और जनसंख्या घनत्व।",
@@ -3130,7 +3130,7 @@
         "Q. 40°S, 50°S और 60°S की पछुआ पवनों को क्या कहते हैं? उत्तर: क्रमशः गरजता चालीसा, भयंकर पचासा और चीखता साठा।"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -3179,7 +3179,7 @@
         "परीक्षा सफलता का मूल मंत्र: पढ़े हुए तथ्यों व मानचित्र बिंदुओं की निरंतर पुनरावृत्ति करें तथा विभिन्न परीक्षा प्रश्नों का समयबद्ध अभ्यास करें।"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -3226,7 +3226,7 @@
       ],
       "keyHighlight": "138 / 138 तथ्य सत्यापित · 42 स्लाइड्स · शत-प्रतिशत प्रतिलेख कवरेज पूर्ण",
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",

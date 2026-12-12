@@ -38,7 +38,7 @@
       ],
       "keyHighlight": "कुल 6 मुख्य विषय खंड · 132 सत्यापित तथ्य · 42 विस्तृत स्लाइड्स",
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_transport_census_1796984927678.jpg",
+        "imageSrc": "/assets/flat/geo-india-transport-flat.png",
         "titleHindi": "भारत के राष्ट्रीय राजमार्ग, रेलवे जोन, जलमार्ग एवं जनगणना मानचित्र (4K एटलस)",
         "focusAreaLabel": "Transport, Ports & Census",
         "captionHindi": "स्वर्णिम चतुर्भुज (दिल्ली–मुंबई–चेन्नई–कोलकाता), उत्तर-दक्षिण व पूर्व-पश्चिम गलियारे, NW-1/NW-2, 13 प्रमुख बंदरगाह और जनसंख्या घनत्व।",
@@ -111,7 +111,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_soils_monsoon_1796984926038.jpg",
+        "imageSrc": "/assets/flat/geo-india-soils-flat.png",
         "titleHindi": "भारत की मृदा श्रेणियाँ, मानसून प्रवाह एवं प्रमुख कृषि क्षेत्र (4K एटलस)",
         "focusAreaLabel": "Soils, Monsoon & Crops",
         "captionHindi": "जलोढ़, काली (रेगुर), लाल-पीली, लैटेराइट, मरुस्थलीय व पर्वतीय मृदा क्षेत्रों सहित दक्षिण-पश्चिम और लौटते मानसून की दिशाएँ।",
@@ -172,7 +172,7 @@
       ],
       "keyHighlight": "टेथिस सागर -> हिमालय उत्थान -> इंडो-ब्रह्मा नदी का विभाजन (प्लेस्टोसीन युग) -> सिंधु + गंगा + ब्रह्मपुत्र",
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_soils_monsoon_1796984926038.jpg",
+        "imageSrc": "/assets/flat/geo-india-soils-flat.png",
         "titleHindi": "भारत की मृदा श्रेणियाँ, मानसून प्रवाह एवं प्रमुख कृषि क्षेत्र (4K एटलस)",
         "focusAreaLabel": "Soils, Monsoon & Crops",
         "captionHindi": "जलोढ़, काली (रेगुर), लाल-पीली, लैटेराइट, मरुस्थलीय व पर्वतीय मृदा क्षेत्रों सहित दक्षिण-पश्चिम और लौटते मानसून की दिशाएँ।",
@@ -251,7 +251,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_rivers_basins_1796984925555.jpg",
+        "imageSrc": "/assets/flat/geo-india-rivers-flat.png",
         "titleHindi": "भारत के प्रमुख नदी तंत्र एवं जल निकासी बेसिन मानचित्र (4K एटलस)",
         "focusAreaLabel": "India Drainage & Basins",
         "captionHindi": "सिंधु-पंचनद (झेलम, चिनाब, रावी, ब्यास, सतलुज), गंगा-यमुना व सहायक नदियाँ, सांगपो-ब्रह्मपुत्र तथा प्रायद्वीपीय नर्मदा-गोदावरी-कृष्णा-कावेरी।",
@@ -297,7 +297,7 @@
       ],
       "examTip": "सिंधु की सबसे बड़ी भारतीय बाईं सहायक नदी (संपूर्ण तंत्र के रूप में) चिनाब है; लद्दाख श्रेणी में जास्कर बाएँ से व श्योक-नुब्रा दाएँ से जुड़ती हैं।",
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_rivers_basins_1796984925555.jpg",
+        "imageSrc": "/assets/flat/geo-india-rivers-flat.png",
         "titleHindi": "भारत के प्रमुख नदी तंत्र एवं जल निकासी बेसिन मानचित्र (4K एटलस)",
         "focusAreaLabel": "India Drainage & Basins",
         "captionHindi": "सिंधु-पंचनद (झेलम, चिनाब, रावी, ब्यास, सतलुज), गंगा-यमुना व सहायक नदियाँ, सांगपो-ब्रह्मपुत्र तथा प्रायद्वीपीय नर्मदा-गोदावरी-कृष्णा-कावेरी।",
@@ -405,7 +405,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_soils_monsoon_1796984926038.jpg",
+        "imageSrc": "/assets/flat/geo-india-soils-flat.png",
         "titleHindi": "भारत की मृदा श्रेणियाँ, मानसून प्रवाह एवं प्रमुख कृषि क्षेत्र (4K एटलस)",
         "focusAreaLabel": "Soils, Monsoon & Crops",
         "captionHindi": "जलोढ़, काली (रेगुर), लाल-पीली, लैटेराइट, मरुस्थलीय व पर्वतीय मृदा क्षेत्रों सहित दक्षिण-पश्चिम और लौटते मानसून की दिशाएँ।",
@@ -515,7 +515,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_rivers_basins_1796984925555.jpg",
+        "imageSrc": "/assets/flat/geo-india-rivers-flat.png",
         "titleHindi": "भारत के प्रमुख नदी तंत्र एवं जल निकासी बेसिन मानचित्र (4K एटलस)",
         "focusAreaLabel": "India Drainage & Basins",
         "captionHindi": "सिंधु-पंचनद (झेलम, चिनाब, रावी, ब्यास, सतलुज), गंगा-यमुना व सहायक नदियाँ, सांगपो-ब्रह्मपुत्र तथा प्रायद्वीपीय नर्मदा-गोदावरी-कृष्णा-कावेरी।",
@@ -612,7 +612,7 @@
         }
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -659,7 +659,7 @@
       ],
       "examTip": "प्रश्न में कभी-कभी उत्तराखंड के बाएँ तट से गंगा की पहली बड़ी सहायक 'रामगंगा' और मैदानी झील से निकलने वाली 'गोमती' के उद्गम (दूधातोली बनाम फुलहर झील) पूछे जाते हैं।",
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_soils_monsoon_1796984926038.jpg",
+        "imageSrc": "/assets/flat/geo-india-soils-flat.png",
         "titleHindi": "भारत की मृदा श्रेणियाँ, मानसून प्रवाह एवं प्रमुख कृषि क्षेत्र (4K एटलस)",
         "focusAreaLabel": "Soils, Monsoon & Crops",
         "captionHindi": "जलोढ़, काली (रेगुर), लाल-पीली, लैटेराइट, मरुस्थलीय व पर्वतीय मृदा क्षेत्रों सहित दक्षिण-पश्चिम और लौटते मानसून की दिशाएँ।",
@@ -757,7 +757,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -831,7 +831,7 @@
       ],
       "keyHighlight": "गंगा (फरक्का) -> (1) हुगली [वितरिका, +दामोदर] · (2) पद्मा (बांग्लादेश) + जमुना (ब्रह्मपुत्र) + बराक -> मेघना -> सुंदरबन डेल्टा",
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_rivers_basins_1796984925555.jpg",
+        "imageSrc": "/assets/flat/geo-india-rivers-flat.png",
         "titleHindi": "भारत के प्रमुख नदी तंत्र एवं जल निकासी बेसिन मानचित्र (4K एटलस)",
         "focusAreaLabel": "India Drainage & Basins",
         "captionHindi": "सिंधु-पंचनद (झेलम, चिनाब, रावी, ब्यास, सतलुज), गंगा-यमुना व सहायक नदियाँ, सांगपो-ब्रह्मपुत्र तथा प्रायद्वीपीय नर्मदा-गोदावरी-कृष्णा-कावेरी।",
@@ -928,7 +928,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_transport_census_1796984927678.jpg",
+        "imageSrc": "/assets/flat/geo-india-transport-flat.png",
         "titleHindi": "भारत के राष्ट्रीय राजमार्ग, रेलवे जोन, जलमार्ग एवं जनगणना मानचित्र (4K एटलस)",
         "focusAreaLabel": "Transport, Ports & Census",
         "captionHindi": "स्वर्णिम चतुर्भुज (दिल्ली–मुंबई–चेन्नई–कोलकाता), उत्तर-दक्षिण व पूर्व-पश्चिम गलियारे, NW-1/NW-2, 13 प्रमुख बंदरगाह और जनसंख्या घनत्व।",
@@ -1039,7 +1039,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_transport_census_1796984927678.jpg",
+        "imageSrc": "/assets/flat/geo-india-transport-flat.png",
         "titleHindi": "भारत के राष्ट्रीय राजमार्ग, रेलवे जोन, जलमार्ग एवं जनगणना मानचित्र (4K एटलस)",
         "focusAreaLabel": "Transport, Ports & Census",
         "captionHindi": "स्वर्णिम चतुर्भुज (दिल्ली–मुंबई–चेन्नई–कोलकाता), उत्तर-दक्षिण व पूर्व-पश्चिम गलियारे, NW-1/NW-2, 13 प्रमुख बंदरगाह और जनसंख्या घनत्व।",
@@ -1114,7 +1114,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_soils_monsoon_1796984926038.jpg",
+        "imageSrc": "/assets/flat/geo-india-soils-flat.png",
         "titleHindi": "भारत की मृदा श्रेणियाँ, मानसून प्रवाह एवं प्रमुख कृषि क्षेत्र (4K एटलस)",
         "focusAreaLabel": "Soils, Monsoon & Crops",
         "captionHindi": "जलोढ़, काली (रेगुर), लाल-पीली, लैटेराइट, मरुस्थलीय व पर्वतीय मृदा क्षेत्रों सहित दक्षिण-पश्चिम और लौटते मानसून की दिशाएँ।",
@@ -1188,7 +1188,7 @@
       ],
       "examTip": "प्रायद्वीपीय पठार पूर्व की ओर झुका होने के बावजूद नर्मदा व तापी (तथा छोटानागपुर में दामोदर) 'भ्रंश घाटी (Rift Valley)' के कारण विपरीत दिशा में तीव्र ढाल से बहकर डेल्टा के स्थान पर ज्वारनदमुख बनाती हैं।",
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_rivers_basins_1796984925555.jpg",
+        "imageSrc": "/assets/flat/geo-india-rivers-flat.png",
         "titleHindi": "भारत के प्रमुख नदी तंत्र एवं जल निकासी बेसिन मानचित्र (4K एटलस)",
         "focusAreaLabel": "India Drainage & Basins",
         "captionHindi": "सिंधु-पंचनद (झेलम, चिनाब, रावी, ब्यास, सतलुज), गंगा-यमुना व सहायक नदियाँ, सांगपो-ब्रह्मपुत्र तथा प्रायद्वीपीय नर्मदा-गोदावरी-कृष्णा-कावेरी।",
@@ -1285,7 +1285,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_rivers_basins_1796984925555.jpg",
+        "imageSrc": "/assets/flat/geo-india-rivers-flat.png",
         "titleHindi": "भारत के प्रमुख नदी तंत्र एवं जल निकासी बेसिन मानचित्र (4K एटलस)",
         "focusAreaLabel": "India Drainage & Basins",
         "captionHindi": "सिंधु-पंचनद (झेलम, चिनाब, रावी, ब्यास, सतलुज), गंगा-यमुना व सहायक नदियाँ, सांगपो-ब्रह्मपुत्र तथा प्रायद्वीपीय नर्मदा-गोदावरी-कृष्णा-कावेरी।",
@@ -1332,7 +1332,7 @@
       ],
       "keyHighlight": "महानदी (सिहावा, CG) -> हीराकुड बाँध (संबलपुर, सबसे लंबा) · रुशिकुल्या तट -> ओलिव रिडले 'अरिबादा' (तापमान आधारित लिंग)",
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_rivers_basins_1796984925555.jpg",
+        "imageSrc": "/assets/flat/geo-india-rivers-flat.png",
         "titleHindi": "भारत के प्रमुख नदी तंत्र एवं जल निकासी बेसिन मानचित्र (4K एटलस)",
         "focusAreaLabel": "India Drainage & Basins",
         "captionHindi": "सिंधु-पंचनद (झेलम, चिनाब, रावी, ब्यास, सतलुज), गंगा-यमुना व सहायक नदियाँ, सांगपो-ब्रह्मपुत्र तथा प्रायद्वीपीय नर्मदा-गोदावरी-कृष्णा-कावेरी।",
@@ -1405,7 +1405,7 @@
       ],
       "examTip": "'इंद्रावती' गोदावरी की सहायक नदी है (न कि कावेरी की, भले ही कावेरी की अधिकांश सहायकों के अंत में '-नी/-ती' आता है); 'मंजीरा' गोदावरी की प्रमुख दाहिनी सहायक है।",
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_rivers_basins_1796984925555.jpg",
+        "imageSrc": "/assets/flat/geo-india-rivers-flat.png",
         "titleHindi": "भारत के प्रमुख नदी तंत्र एवं जल निकासी बेसिन मानचित्र (4K एटलस)",
         "focusAreaLabel": "India Drainage & Basins",
         "captionHindi": "सिंधु-पंचनद (झेलम, चिनाब, रावी, ब्यास, सतलुज), गंगा-यमुना व सहायक नदियाँ, सांगपो-ब्रह्मपुत्र तथा प्रायद्वीपीय नर्मदा-गोदावरी-कृष्णा-कावेरी।",
@@ -1495,7 +1495,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_rivers_basins_1796984925555.jpg",
+        "imageSrc": "/assets/flat/geo-india-rivers-flat.png",
         "titleHindi": "भारत के प्रमुख नदी तंत्र एवं जल निकासी बेसिन मानचित्र (4K एटलस)",
         "focusAreaLabel": "India Drainage & Basins",
         "captionHindi": "सिंधु-पंचनद (झेलम, चिनाब, रावी, ब्यास, सतलुज), गंगा-यमुना व सहायक नदियाँ, सांगपो-ब्रह्मपुत्र तथा प्रायद्वीपीय नर्मदा-गोदावरी-कृष्णा-कावेरी।",
@@ -1576,7 +1576,7 @@
       ],
       "keyHighlight": "मेस्करेन उच्च दाब (मेडागास्कर के पूर्व) -> SE व्यापारिक पवनें -> 0° पार कर कोरिओलिस/फेरेल नियम से दाएँ मुड़ीं -> दक्षिण-पश्चिम मॉनसून",
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -1668,7 +1668,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -1750,7 +1750,7 @@
       ],
       "examTip": "कोरोमंडल तट (तमिलनाडु) पर सर्वाधिक वर्षा अक्टूबर–नवम्बर में 'लौटते / उत्तर-पूर्व मॉनसून' से होती है, न कि दक्षिण-पश्चिम मॉनसून से।",
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -1846,7 +1846,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -1933,7 +1933,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -2009,7 +2009,7 @@
         "परीक्षा तथ्य: भाबर (Bhabar) — 8 से 16 किमी चौड़ी पेटी"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_soils_monsoon_1796984926038.jpg",
+        "imageSrc": "/assets/flat/geo-india-soils-flat.png",
         "titleHindi": "भारत की मृदा श्रेणियाँ, मानसून प्रवाह एवं प्रमुख कृषि क्षेत्र (4K एटलस)",
         "focusAreaLabel": "Soils, Monsoon & Crops",
         "captionHindi": "जलोढ़, काली (रेगुर), लाल-पीली, लैटेराइट, मरुस्थलीय व पर्वतीय मृदा क्षेत्रों सहित दक्षिण-पश्चिम और लौटते मानसून की दिशाएँ।",
@@ -2091,7 +2091,7 @@
         "परीक्षा तथ्य: वुलर झील (भारत की सबसे बड़ी मीठे पानी की झील)"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_rivers_basins_1796984925555.jpg",
+        "imageSrc": "/assets/flat/geo-india-rivers-flat.png",
         "titleHindi": "भारत के प्रमुख नदी तंत्र एवं जल निकासी बेसिन मानचित्र (4K एटलस)",
         "focusAreaLabel": "India Drainage & Basins",
         "captionHindi": "सिंधु-पंचनद (झेलम, चिनाब, रावी, ब्यास, सतलुज), गंगा-यमुना व सहायक नदियाँ, सांगपो-ब्रह्मपुत्र तथा प्रायद्वीपीय नर्मदा-गोदावरी-कृष्णा-कावेरी।",
@@ -2166,7 +2166,7 @@
         "परीक्षा तथ्य: चिनाब (प्राचीन नाम: अस्किनी) — हिमाचल के 'तांदी' में चंद्रा और भागा नदियों के संगम से"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_transport_census_1796984927678.jpg",
+        "imageSrc": "/assets/flat/geo-india-transport-flat.png",
         "titleHindi": "भारत के राष्ट्रीय राजमार्ग, रेलवे जोन, जलमार्ग एवं जनगणना मानचित्र (4K एटलस)",
         "focusAreaLabel": "Transport, Ports & Census",
         "captionHindi": "स्वर्णिम चतुर्भुज (दिल्ली–मुंबई–चेन्नई–कोलकाता), उत्तर-दक्षिण व पूर्व-पश्चिम गलियारे, NW-1/NW-2, 13 प्रमुख बंदरगाह और जनसंख्या घनत्व।",
@@ -2241,7 +2241,7 @@
         "परीक्षा तथ्य: मंदाकिनी 'रुद्रप्रयाग' में (चोराबारी हिमनद से) तथा भागीरथी 'देवप्रयाग' में (गोमुख/गंगोत्री से) मिलती है। — अन्य प्रयाग: विष्णुप्रयाग (धौलीगंगा), नंदप्रयाग (नंदाकिनी) एवं कर्णप्रयाग (पिंडर)"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_rivers_basins_1796984925555.jpg",
+        "imageSrc": "/assets/flat/geo-india-rivers-flat.png",
         "titleHindi": "भारत के प्रमुख नदी तंत्र एवं जल निकासी बेसिन मानचित्र (4K एटलस)",
         "focusAreaLabel": "India Drainage & Basins",
         "captionHindi": "सिंधु-पंचनद (झेलम, चिनाब, रावी, ब्यास, सतलुज), गंगा-यमुना व सहायक नदियाँ, सांगपो-ब्रह्मपुत्र तथा प्रायद्वीपीय नर्मदा-गोदावरी-कृष्णा-कावेरी।",
@@ -2316,7 +2316,7 @@
         "परीक्षा तथ्य: फरक्का (यहीं भारत–बांग्लादेश गंगा जल संधि 1996 संबंधित है)। — छोटानागपुर की भ्रंश घाटी से बहने वाली दामोदर (सहायक: बराकर) हुगली में मिलती है"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_rivers_basins_1796984925555.jpg",
+        "imageSrc": "/assets/flat/geo-india-rivers-flat.png",
         "titleHindi": "भारत के प्रमुख नदी तंत्र एवं जल निकासी बेसिन मानचित्र (4K एटलस)",
         "focusAreaLabel": "India Drainage & Basins",
         "captionHindi": "सिंधु-पंचनद (झेलम, चिनाब, रावी, ब्यास, सतलुज), गंगा-यमुना व सहायक नदियाँ, सांगपो-ब्रह्मपुत्र तथा प्रायद्वीपीय नर्मदा-गोदावरी-कृष्णा-कावेरी।",
@@ -2391,7 +2391,7 @@
         "परीक्षा तथ्य: गुरुत्वीय स्थितिज ऊर्जा -> गतिज ऊर्जा -> टरबाइन द्वारा विद्युत ऊर्जा। — ऊँचाई पर संचित जल में स्थितिज ऊर्जा होती है जो नीचे गिरकर गतिज ऊर्जा में बदलती है।"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_transport_census_1796984927678.jpg",
+        "imageSrc": "/assets/flat/geo-india-transport-flat.png",
         "titleHindi": "भारत के राष्ट्रीय राजमार्ग, रेलवे जोन, जलमार्ग एवं जनगणना मानचित्र (4K एटलस)",
         "focusAreaLabel": "Transport, Ports & Census",
         "captionHindi": "स्वर्णिम चतुर्भुज (दिल्ली–मुंबई–चेन्नई–कोलकाता), उत्तर-दक्षिण व पूर्व-पश्चिम गलियारे, NW-1/NW-2, 13 प्रमुख बंदरगाह और जनसंख्या घनत्व।",
@@ -2466,7 +2466,7 @@
         "परीक्षा तथ्य: अरीय अपवाह प्रतिरूप (Radial Drainage Pattern)"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_rivers_basins_1796984925555.jpg",
+        "imageSrc": "/assets/flat/geo-india-rivers-flat.png",
         "titleHindi": "भारत के प्रमुख नदी तंत्र एवं जल निकासी बेसिन मानचित्र (4K एटलस)",
         "focusAreaLabel": "India Drainage & Basins",
         "captionHindi": "सिंधु-पंचनद (झेलम, चिनाब, रावी, ब्यास, सतलुज), गंगा-यमुना व सहायक नदियाँ, सांगपो-ब्रह्मपुत्र तथा प्रायद्वीपीय नर्मदा-गोदावरी-कृष्णा-कावेरी।",
@@ -2543,7 +2543,7 @@
         "परीक्षा तथ्य: उद्गम: त्र्यंबकेश्वर (नासिक, सह्याद्री)"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_rivers_basins_1796984925555.jpg",
+        "imageSrc": "/assets/flat/geo-india-rivers-flat.png",
         "titleHindi": "भारत के प्रमुख नदी तंत्र एवं जल निकासी बेसिन मानचित्र (4K एटलस)",
         "focusAreaLabel": "India Drainage & Basins",
         "captionHindi": "सिंधु-पंचनद (झेलम, चिनाब, रावी, ब्यास, सतलुज), गंगा-यमुना व सहायक नदियाँ, सांगपो-ब्रह्मपुत्र तथा प्रायद्वीपीय नर्मदा-गोदावरी-कृष्णा-कावेरी।",
@@ -2635,7 +2635,7 @@
         "परीक्षा तथ्य: लौटते हुए / उत्तर-पूर्व मॉनसून से (वापसी NW भारत से प्रारंभ)"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -2733,7 +2733,7 @@
         "परीक्षा तथ्य: काल बैसाखी (प. बंगाल), बारदोली छीरहा/बोरदोईचिला (असम — जूट उपयोगी)"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -2807,7 +2807,7 @@
         "4. दर्रे: रोहतांग (9.02 किमी अटल सुरंग, पूर्वी पीर पंजाल), बारालाचा ला (लाहौल–लेह), बनिहाल–पीर पंजाल (जम्मू–कश्मीर), जोजिला (कश्मीर–लेह), बुर्जिल (कश्मीर–PoK), पेंसी ला (लेह–कश्मीर)।"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_soils_monsoon_1796984926038.jpg",
+        "imageSrc": "/assets/flat/geo-india-soils-flat.png",
         "titleHindi": "भारत की मृदा श्रेणियाँ, मानसून प्रवाह एवं प्रमुख कृषि क्षेत्र (4K एटलस)",
         "focusAreaLabel": "Soils, Monsoon & Crops",
         "captionHindi": "जलोढ़, काली (रेगुर), लाल-पीली, लैटेराइट, मरुस्थलीय व पर्वतीय मृदा क्षेत्रों सहित दक्षिण-पश्चिम और लौटते मानसून की दिशाएँ।",
@@ -2879,7 +2879,7 @@
         "4. फरक्का व डेल्टा: मुख्य धारा पद्मा (बांग्लादेश) + जमुना (ब्रह्मपुत्र) + बराक (मणिपुर) -> मेघना -> सुंदरबन डेल्टा।"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_soils_monsoon_1796984926038.jpg",
+        "imageSrc": "/assets/flat/geo-india-soils-flat.png",
         "titleHindi": "भारत की मृदा श्रेणियाँ, मानसून प्रवाह एवं प्रमुख कृषि क्षेत्र (4K एटलस)",
         "focusAreaLabel": "Soils, Monsoon & Crops",
         "captionHindi": "जलोढ़, काली (रेगुर), लाल-पीली, लैटेराइट, मरुस्थलीय व पर्वतीय मृदा क्षेत्रों सहित दक्षिण-पश्चिम और लौटते मानसून की दिशाएँ।",
@@ -2936,7 +2936,7 @@
         "4. राष्ट्रीय जलमार्ग: NW-1 (1,620 किमी, प्रयागराज–हल्दिया, सबसे लंबा), NW-2 (धुबरी–साडिया, ब्रह्मपुत्र), NW-3 (कोट्टापुरम–कोल्लम, केरल), NW-4 (गोदावरी–कृष्णा), NW-5 (महानदी, ओडिशा), NW-6 (बराक), NW-7 (कोपिली नदी, असम — जुआरी गोवा में है)।"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_transport_census_1796984927678.jpg",
+        "imageSrc": "/assets/flat/geo-india-transport-flat.png",
         "titleHindi": "भारत के राष्ट्रीय राजमार्ग, रेलवे जोन, जलमार्ग एवं जनगणना मानचित्र (4K एटलस)",
         "focusAreaLabel": "Transport, Ports & Census",
         "captionHindi": "स्वर्णिम चतुर्भुज (दिल्ली–मुंबई–चेन्नई–कोलकाता), उत्तर-दक्षिण व पूर्व-पश्चिम गलियारे, NW-1/NW-2, 13 प्रमुख बंदरगाह और जनसंख्या घनत्व।",
@@ -2990,7 +2990,7 @@
         "अन्य: साबरमती, मांडोवी–जुआरी (गोवा), पेरियार–भरतप्पुझा (केरल), लूनी (कच्छ के रण में विलुप्त, खारी), घग्गर (हकरा, थार)।"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_rivers_basins_1796984925555.jpg",
+        "imageSrc": "/assets/flat/geo-india-rivers-flat.png",
         "titleHindi": "भारत के प्रमुख नदी तंत्र एवं जल निकासी बेसिन मानचित्र (4K एटलस)",
         "focusAreaLabel": "India Drainage & Basins",
         "captionHindi": "सिंधु-पंचनद (झेलम, चिनाब, रावी, ब्यास, सतलुज), गंगा-यमुना व सहायक नदियाँ, सांगपो-ब्रह्मपुत्र तथा प्रायद्वीपीय नर्मदा-गोदावरी-कृष्णा-कावेरी।",
@@ -3071,7 +3071,7 @@
         "4. पूर्व-मॉनसून व पेटियाँ: ITCZ/डोलड्रम (0°), अश्व अक्षांश (30°), गरजता चालीसा (40°S), भयंकर पचासा (50°S), चीखता साठा (60°S)।"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -3177,7 +3177,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_soils_monsoon_1796984926038.jpg",
+        "imageSrc": "/assets/flat/geo-india-soils-flat.png",
         "titleHindi": "भारत की मृदा श्रेणियाँ, मानसून प्रवाह एवं प्रमुख कृषि क्षेत्र (4K एटलस)",
         "focusAreaLabel": "Soils, Monsoon & Crops",
         "captionHindi": "जलोढ़, काली (रेगुर), लाल-पीली, लैटेराइट, मरुस्थलीय व पर्वतीय मृदा क्षेत्रों सहित दक्षिण-पश्चिम और लौटते मानसून की दिशाएँ।",
@@ -3264,7 +3264,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_soils_monsoon_1796984926038.jpg",
+        "imageSrc": "/assets/flat/geo-india-soils-flat.png",
         "titleHindi": "भारत की मृदा श्रेणियाँ, मानसून प्रवाह एवं प्रमुख कृषि क्षेत्र (4K एटलस)",
         "focusAreaLabel": "Soils, Monsoon & Crops",
         "captionHindi": "जलोढ़, काली (रेगुर), लाल-पीली, लैटेराइट, मरुस्थलीय व पर्वतीय मृदा क्षेत्रों सहित दक्षिण-पश्चिम और लौटते मानसून की दिशाएँ।",
@@ -3325,7 +3325,7 @@
       ],
       "keyHighlight": "132 / 132 तथ्य सत्यापित · 42 स्लाइड्स · शत-प्रतिशत प्रतिलेख कवरेज पूर्ण",
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_transport_census_1796984927678.jpg",
+        "imageSrc": "/assets/flat/geo-india-transport-flat.png",
         "titleHindi": "भारत के राष्ट्रीय राजमार्ग, रेलवे जोन, जलमार्ग एवं जनगणना मानचित्र (4K एटलस)",
         "focusAreaLabel": "Transport, Ports & Census",
         "captionHindi": "स्वर्णिम चतुर्भुज (दिल्ली–मुंबई–चेन्नई–कोलकाता), उत्तर-दक्षिण व पूर्व-पश्चिम गलियारे, NW-1/NW-2, 13 प्रमुख बंदरगाह और जनसंख्या घनत्व।",

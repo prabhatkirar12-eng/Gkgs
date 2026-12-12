@@ -26,9 +26,12 @@ import { ProgressView } from './components/ProgressView';
 import { AskAiDrawer, buildSlideContext } from './components/AskAiDrawer';
 import { OfflineStatusBanner } from './components/OfflineStatusBanner';
 import { PWAInstallModal } from './components/PWAInstallModal';
+import { DeviceReadingBar } from './components/DeviceReadingBar';
+import { AndroidBottomNav } from './components/AndroidBottomNav';
 import { useOnlineStatus } from './hooks/useOnlineStatus';
 import { usePWAInstall } from './hooks/usePWAInstall';
 import { useOfflinePack } from './hooks/useOfflinePack';
+import { useReadingPreferences } from './hooks/useReadingPreferences';
 import { getSubjectTheme } from './utils/subjectTheme';
 import {
   loadCustomPdfQuestions,
@@ -364,6 +367,15 @@ export default function App() {
 
   const isOnline = useOnlineStatus();
   const {
+    preferences: readingPrefs,
+    effectiveLayout,
+    viewportWidth,
+    styleTokens,
+    setDeviceMode,
+    setFontScale,
+    setReadingTone,
+  } = useReadingPreferences();
+  const {
     isInstalled: isPwaInstalled,
     canNativeInstall,
     platformMode: pwaPlatformMode,
@@ -424,12 +436,24 @@ export default function App() {
         : 'All';
   const ambientTheme = getSubjectTheme(ambientSubject);
 
+  const isAndroidLayout = effectiveLayout === 'android';
+  const constrainedDesktopPreview = isAndroidLayout && viewportWidth >= 640;
+
   return (
     <MotionConfig reducedMotion="user">
       <div
-        className="relative min-h-screen flex flex-col bg-[#F8F3F5] text-[#25151E] overflow-x-clip transition-colors duration-500"
+        className={`relative min-h-screen flex flex-col overflow-x-clip transition-colors duration-500 ${
+          isAndroidLayout ? 'pb-20' : ''
+        }`}
         style={
           {
+            backgroundColor: styleTokens.canvasBg,
+            color: styleTokens.inkPrimary,
+            '--bg-canvas': styleTokens.canvasBg,
+            '--ink-primary': styleTokens.inkPrimary,
+            '--ink-secondary': styleTokens.inkSecondary,
+            '--reader-scale': styleTokens.fontScaleMultiplier,
+            '--reader-lh': styleTokens.lineHeight,
             '--theme-accent': ambientTheme.accentHex,
             '--theme-accent-deep': ambientTheme.accentDeepHex,
             '--theme-soft': ambientTheme.softHex,
@@ -487,6 +511,7 @@ export default function App() {
           canNativeInstall={canNativeInstall}
           installingPwa={installingPwa}
           onPwaAction={handlePwaPrimaryAction}
+          effectiveLayout={effectiveLayout}
         />
 
         <OfflineStatusBanner
@@ -494,6 +519,16 @@ export default function App() {
           cachedCount={offlineStatus.cachedCount}
           totalCount={offlineStatus.totalCount}
         />
+
+        <div className="relative z-10">
+          <DeviceReadingBar
+            preferences={readingPrefs}
+            effectiveLayout={effectiveLayout}
+            onChangeDeviceMode={setDeviceMode}
+            onChangeFontScale={setFontScale}
+            onChangeReadingTone={setReadingTone}
+          />
+        </div>
 
         <div className="relative z-10 flex-1">
           <AnimatePresence mode="wait">
@@ -530,6 +565,7 @@ export default function App() {
                   downloadingOffline={downloadingOffline}
                   offlineError={offlineError}
                   onDownloadAllOffline={downloadAllOffline}
+                  effectiveLayout={effectiveLayout}
                 />
               )}
 
@@ -546,6 +582,7 @@ export default function App() {
                   onAddParsedPdfQuestions={handleAddParsedPdfQuestions}
                   onRemovePdfSource={handleRemovePdfSource}
                   onOpenAskAi={handleOpenAskAi}
+                  effectiveLayout={effectiveLayout}
                 />
               )}
 
@@ -574,6 +611,7 @@ export default function App() {
                   onRemovePdfSource={handleRemovePdfSource}
                   onAddAiQuestions={handleAddAiQuestions}
                   onOpenAskAi={handleOpenAskAi}
+                  effectiveLayout={effectiveLayout}
                 />
               )}
 
@@ -591,13 +629,18 @@ export default function App() {
                   onToggleComplete={handleToggleComplete}
                   onResetProgress={handleResetProgress}
                   onOpenAskAi={handleOpenAskAi}
+                  effectiveLayout={effectiveLayout}
                 />
               )}
             </motion.div>
           </AnimatePresence>
         </div>
 
-        <footer className="relative z-10 max-w-[1280px] w-full mx-auto px-4 sm:px-8 py-6 border-t border-[#E6CFD7]/80 flex flex-col sm:flex-row items-center justify-between gap-3 font-hindi text-xs text-[#513342]">
+        <footer
+          className={`relative z-10 w-full mx-auto px-4 sm:px-8 py-6 border-t border-[#E6CFD7]/80 flex flex-col sm:flex-row items-center justify-between gap-3 font-hindi text-xs text-[#513342] ${
+            isAndroidLayout ? 'max-w-[460px]' : 'max-w-[1280px]'
+          }`}
+        >
           <span>परमार SSC व रेलवे NTPC GK/GS 2026-27 · आसान हिंदी अध्ययन मंच</span>
           <span className="font-mono-num">
             34 लेक्चर ·{' '}
@@ -606,28 +649,45 @@ export default function App() {
           </span>
         </footer>
 
-        {/* Persistent Omnipresent Ask AI Button */}
-        <motion.button
-          type="button"
-          initial={{ scale: 0.7, opacity: 0, y: 24 }}
-          animate={{ scale: 1, opacity: 1, y: 0 }}
-          transition={{ type: 'spring', stiffness: 360, damping: 24, delay: 0.25 }}
-          whileHover={{ scale: 1.07, y: -3 }}
-          whileTap={{ scale: 0.93 }}
-          onClick={() => handleOpenAskAi()}
-          aria-label="AI हिंदी शिक्षक खोलें"
-          className="fixed bottom-5 right-5 z-30 clay-btn-primary clay-glow-pulse px-4 py-3 font-hindi text-xs sm:text-sm font-extrabold inline-flex items-center gap-2 whitespace-nowrap cursor-pointer shadow-xl"
-          style={{ background: ambientTheme.buttonGradientCss }}
-        >
-          <motion.span
-            animate={{ rotate: [0, 12, -10, 0] }}
-            transition={{ duration: 3.4, repeat: Infinity, ease: 'easeInOut' }}
-            className="inline-flex"
+        {/* Android Bottom Thumb Navigation (shown on mobile or Android mode) */}
+        {isAndroidLayout && (
+          <AndroidBottomNav
+            activeView={activeView}
+            accentHex={ambientTheme.accentHex}
+            constrainedDesktopPreview={constrainedDesktopPreview}
+            onNavigate={(view) => {
+              if (view === 'viewer') setViewerInitialTab('slides');
+              setActiveView(view);
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }}
+            onOpenAskAi={() => handleOpenAskAi()}
+          />
+        )}
+
+        {/* Persistent Ask AI Button (Laptop mode only; Android has it in Bottom Nav) */}
+        {!isAndroidLayout && (
+          <motion.button
+            type="button"
+            initial={{ scale: 0.7, opacity: 0, y: 24 }}
+            animate={{ scale: 1, opacity: 1, y: 0 }}
+            transition={{ type: 'spring', stiffness: 360, damping: 24, delay: 0.25 }}
+            whileHover={{ scale: 1.07, y: -3 }}
+            whileTap={{ scale: 0.93 }}
+            onClick={() => handleOpenAskAi()}
+            aria-label="AI हिंदी शिक्षक खोलें"
+            className="fixed bottom-5 right-5 z-30 clay-btn-primary clay-glow-pulse px-4 py-3 font-hindi text-xs sm:text-sm font-extrabold inline-flex items-center gap-2 whitespace-nowrap cursor-pointer shadow-xl"
+            style={{ background: ambientTheme.buttonGradientCss }}
           >
-            <Sparkles className="w-4 h-4" style={{ color: ambientTheme.accentDeepHex }} />
-          </motion.span>
-          <span>AI शिक्षक</span>
-        </motion.button>
+            <motion.span
+              animate={{ rotate: [0, 12, -10, 0] }}
+              transition={{ duration: 3.4, repeat: Infinity, ease: 'easeInOut' }}
+              className="inline-flex"
+            >
+              <Sparkles className="w-4 h-4" style={{ color: ambientTheme.accentDeepHex }} />
+            </motion.span>
+            <span>AI शिक्षक</span>
+          </motion.button>
+        )}
 
         <AskAiDrawer
           open={askAiOpen}

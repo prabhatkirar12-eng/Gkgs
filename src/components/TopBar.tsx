@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { ChevronDown, LogOut, RefreshCw, Sparkles } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
 import type { User } from 'firebase/auth';
+import type { EffectiveDeviceLayout } from '../utils/readingLayout';
 import { PWAInstallButton } from './PWAInstallButton';
 
 export type AppView = 'home' | 'lectures' | 'viewer' | 'progress';
@@ -20,6 +21,7 @@ interface TopBarProps {
   canNativeInstall: boolean;
   installingPwa: boolean;
   onPwaAction: () => void;
+  effectiveLayout: EffectiveDeviceLayout;
 }
 
 const NAV_ITEMS: { id: AppView; label: string }[] = [
@@ -66,6 +68,7 @@ export function TopBar({
   canNativeInstall,
   installingPwa,
   onPwaAction,
+  effectiveLayout,
 }: TopBarProps) {
   const [menuOpen, setMenuOpen] = useState(false);
   const [imgFailed, setImgFailed] = useState(false);
@@ -109,10 +112,14 @@ export function TopBar({
           परमार GK/GS
         </motion.button>
 
-        {/* Zone 2: Clean single-line Hindi navigation links (desktop) */}
+        {/* Zone 2: Clean single-line Hindi navigation links (laptop mode) */}
         <nav
           aria-label="मुख्य नेविगेशन"
-          className="hidden md:flex items-center gap-7"
+          className={
+            effectiveLayout === 'laptop'
+              ? 'hidden md:flex items-center gap-7'
+              : 'hidden'
+          }
         >
           {NAV_ITEMS.map((item) => {
             const isActive = activeView === item.id;
@@ -268,43 +275,45 @@ export function TopBar({
         </div>
       </div>
 
-      {/* Mobile compact single-line scrollable nav row (hidden on desktop) */}
-      <nav
-        aria-label="मोबाइल नेविगेशन"
-        className="md:hidden border-t border-[#E6CFD7]/60 px-4 py-1.5 flex items-center justify-between gap-3 overflow-x-auto"
-      >
-        {NAV_ITEMS.map((item) => {
-          const isActive = activeView === item.id;
-          return (
-            <button
-              key={item.id}
-              type="button"
-              onClick={() => onNavigate(item.id)}
-              className={`relative py-1.5 font-hindi text-xs font-bold whitespace-nowrap shrink-0 transition-colors cursor-pointer ${
-                isActive ? '' : 'text-[#513342]'
-              }`}
-              style={isActive ? { color: accentHex } : undefined}
-            >
-              {item.label}
-              {isActive && (
-                <span
-                  className="absolute left-0 right-0 bottom-0 h-0.5 rounded-full"
-                  style={{ backgroundColor: accentHex }}
-                />
-              )}
-            </button>
-          );
-        })}
-        <button
-          type="button"
-          onClick={onOpenAskAi}
-          className="py-1.5 font-hindi text-xs font-bold whitespace-nowrap shrink-0 inline-flex items-center gap-1 cursor-pointer"
-          style={{ color: accentHex }}
+      {/* When Laptop mode is forced on a narrow screen, allow clean compact horizontal nav */}
+      {effectiveLayout === 'laptop' && (
+        <nav
+          aria-label="लैपटॉप नेविगेशन (छोटी स्क्रीन)"
+          className="md:hidden border-t border-[#E6CFD7]/60 px-4 py-1.5 flex items-center justify-between gap-3 overflow-x-auto"
         >
-          <Sparkles className="w-3 h-3" />
-          AI शिक्षक
-        </button>
-      </nav>
+          {NAV_ITEMS.map((item) => {
+            const isActive = activeView === item.id;
+            return (
+              <button
+                key={item.id}
+                type="button"
+                onClick={() => onNavigate(item.id)}
+                className={`relative py-1.5 font-hindi text-xs font-bold whitespace-nowrap shrink-0 transition-colors cursor-pointer ${
+                  isActive ? '' : 'text-[#513342]'
+                }`}
+                style={isActive ? { color: accentHex } : undefined}
+              >
+                {item.label}
+                {isActive && (
+                  <span
+                    className="absolute left-0 right-0 bottom-0 h-0.5 rounded-full"
+                    style={{ backgroundColor: accentHex }}
+                  />
+                )}
+              </button>
+            );
+          })}
+          <button
+            type="button"
+            onClick={onOpenAskAi}
+            className="py-1.5 font-hindi text-xs font-bold whitespace-nowrap shrink-0 inline-flex items-center gap-1 cursor-pointer"
+            style={{ color: accentHex }}
+          >
+            <Sparkles className="w-3 h-3" />
+            AI शिक्षक
+          </button>
+        </nav>
+      )}
     </motion.header>
   );
 }

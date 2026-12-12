@@ -24,6 +24,7 @@ import type {
 import { getSubjectTheme } from '../utils/subjectTheme';
 import { simplifyHindiText } from '../utils/easyHindi';
 import type { OfflinePackStatus } from '../utils/offlinePack';
+import type { EffectiveDeviceLayout } from '../utils/readingLayout';
 import { GoogleMarkIcon } from './TopBar';
 import { PWAInstallButton } from './PWAInstallButton';
 
@@ -49,55 +50,60 @@ interface HomeViewProps {
   downloadingOffline: boolean;
   offlineError: string | null;
   onDownloadAllOffline: () => Promise<void>;
+  effectiveLayout: EffectiveDeviceLayout;
 }
 
 const SUBJECT_CARDS: {
   subject: SubjectCategory;
   hindiLabel: string;
   description: string;
-  image?: string;
+  image: string;
 }[] = [
   {
     subject: 'Polity',
     hindiLabel: 'संविधान और राजव्यवस्था',
     description:
       'प्रस्तावना, मूल अधिकार, सरकार के नियम (DPSP), संसद, राष्ट्रपति, सुप्रीम कोर्ट और पंचायत।',
+    image: '/assets/flat/subject-polity-flat.png',
   },
   {
     subject: 'Geography',
     hindiLabel: 'भारत और विश्व भूगोल',
     description:
       'अक्षांश-देशांतर, पहाड़-पठार, नदी तंत्र, मिट्टी-फसलें, जनगणना और परिवहन नक्शों के साथ।',
-    image: '/src/assets/images/clay_india_compass_1796964081888.jpg',
+    image: '/assets/flat/subject-geography-flat.png',
   },
   {
     subject: 'History',
     hindiLabel: 'पूरा भारतीय इतिहास',
     description:
       'सिंधु-वैदिक, मौर्य-गुप्त, दिल्ली सल्तनत, मुगल काल, भक्ति-सूफी और 1857 से 1947 तक का आज़ादी संग्राम।',
+    image: '/assets/flat/subject-history-flat.png',
   },
   {
     subject: 'Economics',
     hindiLabel: 'भारतीय अर्थव्यवस्था',
     description:
       'पंचवर्षीय योजनाएँ, नीति आयोग, RBI नीति, बैंक, गरीबी-बेरोजगारी, बजट और टैक्स के आसान चार्ट।',
+    image: '/assets/flat/subject-economics-flat.png',
   },
   {
     subject: 'Static GK',
     hindiLabel: 'स्टैटिक सामान्य ज्ञान',
     description:
       'मंदिर शैली, भाषाएँ, चित्रकला-किताबें, लोक और शास्त्रीय नृत्य, शास्त्रीय संगीत-घराने व त्योहार।',
+    image: '/assets/flat/subject-static-gk-flat.png',
   },
   {
     subject: 'Science',
     hindiLabel: 'विज्ञान (जीव और रसायन विज्ञान)',
     description:
       'कोशिका, मानव शरीर, विटामिन-रोग, पदार्थ, परमाणु, pH स्केल और धातु–अधातु एकदम आसान भाषा में।',
-    image: '/src/assets/images/clay_science_atom_1796964083597.jpg',
+    image: '/assets/flat/subject-science-flat.png',
   },
 ];
 
-function ResilientClayImage({
+function ResilientFlatImage({
   src,
   alt,
   fallbackTitle,
@@ -110,9 +116,9 @@ function ResilientClayImage({
 
   if (failed) {
     return (
-      <div className="w-full h-full min-h-[220px] clay-inset flex flex-col items-center justify-center p-6 text-center">
-        <Compass className="w-10 h-10 text-[#C82962] mb-2" />
-        <p className="font-hindi text-sm font-semibold text-[#25151E]">{fallbackTitle}</p>
+      <div className="w-full h-full min-h-[160px] clay-inset flex flex-col items-center justify-center p-4 text-center">
+        <Compass className="w-8 h-8 text-[#C82962] mb-2" />
+        <p className="font-hindi text-xs font-semibold text-[#25151E]">{fallbackTitle}</p>
       </div>
     );
   }
@@ -123,7 +129,7 @@ function ResilientClayImage({
       alt={alt}
       referrerPolicy="no-referrer"
       onError={() => setFailed(true)}
-      className="w-full h-full object-cover rounded-[22px]"
+      className="w-full h-full object-contain rounded-[18px]"
     />
   );
 }
@@ -150,7 +156,9 @@ export function HomeView({
   downloadingOffline,
   offlineError,
   onDownloadAllOffline,
+  effectiveLayout,
 }: HomeViewProps) {
+  const isAndroid = effectiveLayout === 'android';
   const totalLectures = manifest.length;
   const completedCount = progress.completedLectures.length;
   const completionPct =
@@ -167,7 +175,13 @@ export function HomeView({
   const recentTheme = getSubjectTheme(recentEntry?.subject);
 
   return (
-    <main className="max-w-[1280px] mx-auto px-4 sm:px-8 py-8 sm:py-12 space-y-12">
+    <main
+      className={`mx-auto ${
+        isAndroid
+          ? 'max-w-[460px] px-3.5 py-5 space-y-6'
+          : 'max-w-[1280px] px-4 sm:px-8 py-8 sm:py-12 space-y-12'
+      }`}
+    >
       <AnimatePresence>
         {authError && (
           <motion.div
@@ -189,31 +203,43 @@ export function HomeView({
         )}
       </AnimatePresence>
 
-      {/* Hero Split Section */}
+      {/* Hero Split Section (Android-first stack -> Laptop 12-col split) */}
       <motion.section
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
-        className="clay-surface p-6 sm:p-10"
+        className={`clay-surface ${isAndroid ? 'p-5' : 'p-6 sm:p-10'}`}
       >
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
-          <div className="lg:col-span-7 flex flex-col justify-between space-y-6">
+        <div
+          className={`grid gap-6 items-stretch ${
+            isAndroid ? 'grid-cols-1' : 'grid-cols-1 lg:grid-cols-12 lg:gap-8'
+          }`}
+        >
+          <div
+            className={`flex flex-col justify-between space-y-5 ${
+              isAndroid ? '' : 'lg:col-span-7'
+            }`}
+          >
             <motion.div
               initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.45, delay: 0.06 }}
-              className="space-y-4"
+              className="space-y-3"
             >
               <p className="font-hindi text-xs font-extrabold tracking-wide text-[#C82962]">
                 परमार SSC व रेलवे NTPC GK/GS सीरीज 2026-27 · आसान हिंदी मोड
               </p>
               <h1
-                className="font-hindi text-3xl sm:text-4xl lg:text-[40px] font-extrabold tracking-tight text-[#25151E] leading-[1.24]"
+                className={`font-hindi font-extrabold tracking-tight text-[#25151E] leading-[1.24] ${
+                  isAndroid
+                    ? 'text-2xl'
+                    : 'text-3xl sm:text-4xl lg:text-[40px]'
+                }`}
                 style={{ textWrap: 'balance' }}
               >
                 आसान हिंदी में सभी 34 लेक्चर और 5-विकल्प पोस्टमार्टम PYQ अभ्यास
               </h1>
-              <p className="font-hindi text-base sm:text-[17px] text-[#513342] max-w-2xl">
+              <p className="font-hindi reader-point-text text-[#513342] max-w-2xl">
                 हर विषय के रंगीन स्लाइड, नक्शे, आसान बोलचाल के नोट्स और हर लेक्चर के बाद 5 विकल्पों वाला पोस्टमार्टम PYQ टेस्ट — जहाँ सही जवाब के साथ बाकी 4 विकल्प भी समझाए जाते हैं।
               </p>
             </motion.div>
@@ -305,35 +331,41 @@ export function HomeView({
           </div>
 
           <motion.div
-            initial={{ opacity: 0, scale: 0.94, y: 12 }}
+            initial={{ opacity: 0, scale: 0.96, y: 12 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
-            transition={{ duration: 0.55, delay: 0.14, ease: [0.22, 1, 0.36, 1] }}
-            className="lg:col-span-5"
+            transition={{ duration: 0.45, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
+            className={isAndroid ? 'order-first' : 'lg:col-span-5'}
           >
-            <motion.div
-              whileHover={{ scale: 1.02, rotate: 0.5 }}
-              transition={{ type: 'spring', stiffness: 260, damping: 20 }}
-              className="h-full min-h-[260px] lg:min-h-[340px] clay-card clay-float p-3 overflow-hidden"
+            <div
+              className={`h-full flat-illustration-frame p-2 sm:p-3 overflow-hidden flex items-center justify-center bg-[#FFF6F8] ${
+                isAndroid ? 'aspect-[3/2]' : 'min-h-[240px] lg:min-h-[320px]'
+              }`}
             >
-              <ResilientClayImage
-                src="/src/assets/images/clay_hero_academy_1796964081760.jpg"
-                alt="परमार GK/GS हिंदी अध्ययन डेस्क"
+              <ResilientFlatImage
+                src="/assets/flat/hero-study-flat.png"
+                alt="Android और Laptop पर परमार GK/GS हिंदी अध्ययन"
                 fallbackTitle="परमार GK/GS आसान हिंदी मंच"
               />
-            </motion.div>
+            </div>
           </motion.div>
         </div>
       </motion.section>
 
       {/* Continue Learning & Multi-User Overall Progress */}
-      <section className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+      <section
+        className={`grid gap-6 items-stretch ${
+          isAndroid ? 'grid-cols-1' : 'grid-cols-1 lg:grid-cols-12'
+        }`}
+      >
         {recentEntry && (
           <motion.div
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.45, delay: 0.18 }}
             whileHover={{ y: -3 }}
-            className="lg:col-span-7 clay-card p-6 sm:p-7 flex flex-col justify-between space-y-5"
+            className={`clay-card p-5 sm:p-7 flex flex-col justify-between space-y-5 ${
+              isAndroid ? '' : 'lg:col-span-7'
+            }`}
             style={{
               background: `linear-gradient(145deg, #FFFFFF 0%, ${recentTheme.surfaceTintHex} 100%)`,
               borderColor: recentTheme.borderHex,
@@ -394,7 +426,9 @@ export function HomeView({
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.45, delay: 0.24 }}
           whileHover={{ y: -3 }}
-          className="lg:col-span-5 clay-card p-6 sm:p-7 flex flex-col justify-between space-y-5"
+          className={`clay-card p-5 sm:p-7 flex flex-col justify-between space-y-5 ${
+            isAndroid ? '' : 'lg:col-span-5'
+          }`}
         >
           <div className="flex items-start justify-between gap-4">
             <div className="space-y-1 min-w-0">
@@ -408,17 +442,13 @@ export function HomeView({
                   : 'लोकल मोड · डिवाइस सिंक के लिए Google लॉगिन करें'}
               </p>
             </div>
-            <motion.div
-              whileHover={{ rotate: [-3, 3, 0], scale: 1.06 }}
-              transition={{ duration: 0.35 }}
-              className="w-16 h-16 rounded-2xl overflow-hidden shrink-0 clay-inset p-1"
-            >
-              <ResilientClayImage
-                src="/src/assets/images/clay_progress_trophy_1796964083377.jpg"
+            <div className="w-16 h-16 flat-illustration-frame overflow-hidden shrink-0 p-1">
+              <ResilientFlatImage
+                src="/assets/flat/progress-trophy-flat.png"
                 alt="प्रगति ट्रॉफी"
                 fallbackTitle="प्रगति"
               />
-            </motion.div>
+            </div>
           </div>
 
           <div className="space-y-2">
@@ -598,7 +628,11 @@ export function HomeView({
           </div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div
+          className={`grid gap-5 ${
+            isAndroid ? 'grid-cols-1' : 'grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6'
+          }`}
+        >
           {SUBJECT_CARDS.map((card, idx) => {
             const theme = getSubjectTheme(card.subject);
             const subjectDecks = manifest.filter((m) => m.subject === card.subject);
@@ -621,7 +655,7 @@ export function HomeView({
                 whileHover={{ y: -6, scale: 1.015 }}
                 whileTap={{ scale: 0.98 }}
                 onClick={() => onBrowseSubject(card.subject)}
-                className="clay-card clay-card-interactive p-6 text-left flex flex-col justify-between gap-4 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2"
+                className="clay-card clay-card-interactive p-5 sm:p-6 text-left flex flex-col justify-between gap-4 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2"
                 style={{
                   background: `linear-gradient(150deg, #FFFFFF 0%, ${theme.surfaceTintHex} 100%)`,
                   borderColor: theme.borderHex,
@@ -640,24 +674,17 @@ export function HomeView({
                         {card.hindiLabel}
                       </h3>
                     </div>
-                    {card.image ? (
-                      <div className="w-12 h-12 rounded-xl overflow-hidden shrink-0 clay-inset p-0.5">
-                        <ResilientClayImage
-                          src={card.image}
-                          alt={card.hindiLabel}
-                          fallbackTitle={card.hindiLabel}
-                        />
-                      </div>
-                    ) : (
-                      <div
-                        className="w-11 h-11 rounded-2xl flex items-center justify-center shrink-0"
-                        style={{ backgroundColor: theme.softHex }}
-                      >
-                        <BookOpen className="w-5 h-5" style={{ color: theme.accentHex }} />
-                      </div>
-                    )}
+                    <div className="w-14 h-14 flat-illustration-frame overflow-hidden shrink-0 p-1">
+                      <ResilientFlatImage
+                        src={card.image}
+                        alt={card.hindiLabel}
+                        fallbackTitle={card.hindiLabel}
+                      />
+                    </div>
                   </div>
-                  <p className="font-hindi text-sm text-[#513342]">{card.description}</p>
+                  <p className="font-hindi reader-point-text text-[#513342]">
+                    {card.description}
+                  </p>
                 </div>
 
                 <div

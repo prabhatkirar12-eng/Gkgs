@@ -38,7 +38,7 @@
       ],
       "keyHighlight": "कुल 6 मुख्य विषय खंड · 136 सत्यापित तथ्य · 42 विस्तृत स्लाइड्स",
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_transport_census_1796984927678.jpg",
+        "imageSrc": "/assets/flat/geo-india-transport-flat.png",
         "titleHindi": "भारत के राष्ट्रीय राजमार्ग, रेलवे जोन, जलमार्ग एवं जनगणना मानचित्र (4K एटलस)",
         "focusAreaLabel": "Transport, Ports & Census",
         "captionHindi": "स्वर्णिम चतुर्भुज (दिल्ली–मुंबई–चेन्नई–कोलकाता), उत्तर-दक्षिण व पूर्व-पश्चिम गलियारे, NW-1/NW-2, 13 प्रमुख बंदरगाह और जनसंख्या घनत्व।",
@@ -89,7 +89,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -135,7 +135,7 @@
       ],
       "keyHighlight": "हिमालय (~40–50 मिलियन वर्ष, नवीन वलित) बनाम प्रायद्वीपीय पठार (~300–400 मिलियन वर्ष) बनाम अरावली (~500 मिलियन वर्ष, प्राचीन वलित)",
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_himalayas_plateaus_1796984925328.jpg",
+        "imageSrc": "/assets/flat/geo-india-himalayas-flat.png",
         "titleHindi": "भारत का भौतिक मानचित्र — हिमालय, दर्रे, पठार, घाट एवं द्वीप समूह (4K एटलस)",
         "focusAreaLabel": "India Physical Relief",
         "captionHindi": "ट्रांस-हिमालय (काराकोरम-लद्दाख-जास्कर), महान-लघु-शिवालिक हिमालय, प्रमुख दर्रे, अरावली, विंध्य-सतपुड़ा, दक्कन पठार व द्वीप समूह।",
@@ -232,7 +232,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -349,7 +349,7 @@
       },
       "asrNote": "उत्तराखंड के द्वितीय शिखर के उल्लेख में वक्ता का आशय 'माउंट कामेट' से था (मौखिक रूप से मकालू का नाम दोहराया गया, जबकि नेपाल के संदर्भ में मकालू-धौलागिरी-अन्नपूर्णा स्पष्ट किए गए हैं)।",
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -460,7 +460,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -571,7 +571,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -654,7 +654,7 @@
       ],
       "keyHighlight": "पठार (औसत ऊँचाई ~500–600 मी., समतल शीर्ष) · नर्मदा विभाजन -> मध्य उच्चभूमि + दक्कन + मेघालय/कार्बी आंगलोंग (माल्दा गैप पार)",
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -760,7 +760,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_himalayas_plateaus_1796984925328.jpg",
+        "imageSrc": "/assets/flat/geo-india-himalayas-flat.png",
         "titleHindi": "भारत का भौतिक मानचित्र — हिमालय, दर्रे, पठार, घाट एवं द्वीप समूह (4K एटलस)",
         "focusAreaLabel": "India Physical Relief",
         "captionHindi": "ट्रांस-हिमालय (काराकोरम-लद्दाख-जास्कर), महान-लघु-शिवालिक हिमालय, प्रमुख दर्रे, अरावली, विंध्य-सतपुड़ा, दक्कन पठार व द्वीप समूह।",
@@ -864,7 +864,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_transport_census_1796984927678.jpg",
+        "imageSrc": "/assets/flat/geo-india-transport-flat.png",
         "titleHindi": "भारत के राष्ट्रीय राजमार्ग, रेलवे जोन, जलमार्ग एवं जनगणना मानचित्र (4K एटलस)",
         "focusAreaLabel": "Transport, Ports & Census",
         "captionHindi": "स्वर्णिम चतुर्भुज (दिल्ली–मुंबई–चेन्नई–कोलकाता), उत्तर-दक्षिण व पूर्व-पश्चिम गलियारे, NW-1/NW-2, 13 प्रमुख बंदरगाह और जनसंख्या घनत्व।",
@@ -950,7 +950,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -1041,7 +1041,7 @@
         "परीक्षा तथ्य: पूर्वी हिमालय में सर्वाधिक ऊँचाई विविधता"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -1133,7 +1133,7 @@
         "परीक्षा तथ्य: टेथिस सागर नामक उथली भू-सन्नति (Shallow Trough / Geosyncline)"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_rivers_basins_1796984925555.jpg",
+        "imageSrc": "/assets/flat/geo-india-rivers-flat.png",
         "titleHindi": "भारत के प्रमुख नदी तंत्र एवं जल निकासी बेसिन मानचित्र (4K एटलस)",
         "focusAreaLabel": "India Drainage & Basins",
         "captionHindi": "सिंधु-पंचनद (झेलम, चिनाब, रावी, ब्यास, सतलुज), गंगा-यमुना व सहायक नदियाँ, सांगपो-ब्रह्मपुत्र तथा प्रायद्वीपीय नर्मदा-गोदावरी-कृष्णा-कावेरी।",
@@ -1230,7 +1230,7 @@
         "परीक्षा तथ्य: राजमहल पहाड़ियाँ माल्दा गैप को अलग करती हैं"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -1314,7 +1314,7 @@
         "परीक्षा तथ्य: मैकाल = अमरकंटक · सतपुड़ा = धूपगढ़ (1,350–1,352 मी., महादेव पहाड़ी) · छोटानागपुर = पारसनाथ (1,365 मी., झारखंड)"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_himalayas_plateaus_1796984925328.jpg",
+        "imageSrc": "/assets/flat/geo-india-himalayas-flat.png",
         "titleHindi": "भारत का भौतिक मानचित्र — हिमालय, दर्रे, पठार, घाट एवं द्वीप समूह (4K एटलस)",
         "focusAreaLabel": "India Physical Relief",
         "captionHindi": "ट्रांस-हिमालय (काराकोरम-लद्दाख-जास्कर), महान-लघु-शिवालिक हिमालय, प्रमुख दर्रे, अरावली, विंध्य-सतपुड़ा, दक्कन पठार व द्वीप समूह।",
@@ -1404,7 +1404,7 @@
         "परीक्षा तथ्य: कोंकण तट (पश्चिमी निमग्न तटीय मैदान)"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_rivers_basins_1796984925555.jpg",
+        "imageSrc": "/assets/flat/geo-india-rivers-flat.png",
         "titleHindi": "भारत के प्रमुख नदी तंत्र एवं जल निकासी बेसिन मानचित्र (4K एटलस)",
         "focusAreaLabel": "India Drainage & Basins",
         "captionHindi": "सिंधु-पंचनद (झेलम, चिनाब, रावी, ब्यास, सतलुज), गंगा-यमुना व सहायक नदियाँ, सांगपो-ब्रह्मपुत्र तथा प्रायद्वीपीय नर्मदा-गोदावरी-कृष्णा-कावेरी।",
@@ -1483,7 +1483,7 @@
         "परीक्षा तथ्य: 9° चैनल (लक्षद्वीप–मिनिकॉय) अथवा 11° चैनल (अमीनीदीवी–कन्नानोर उपसमूह)"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -1556,7 +1556,7 @@
         "शिखर: एवरेस्ट (8,848 मी.), K2 (8,611 मी., PoK, काराकोरम), कंचनजंघा (8,598 मी., सिक्किम, PoK बाहर भारत #1), ल्होत्से (8,516 मी.), नंदा देवी (7,816 मी., UK #1) व कामेट (UK), मकालू–धौलागिरी (श्वेत पर्वत)–अन्नपूर्णा (नेपाल)।"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -1623,7 +1623,7 @@
         "दर्रे: अटल सुरंग (9.02 किमी, पीर पंजाल), शिपकी ला, रोहतांग, बारालाचा ला, बनिहाल, बुर्जिल, जोजिला, पेंसी ला, फोटु ला (जास्कर), मिंताका–अघिल, मिगला (~5,913 मी.)/उमलिंग ला।"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -1696,7 +1696,7 @@
         "4. पश्चिमी बनाम पूर्वी घाट: पश्चिमी घाट (6 राज्य, UNESCO 2012, 1,200 मी., सतत, केरल सर्वोच्च — अनामुडी 2,695 मी. अन्नामलाई, दोदाबेट्टा नीलगिरि/ऊटी — थाल [मुंबई–नासिक], भोर [मुंबई–पुणे], पालघाट दर्रा) बनाम पूर्वी घाट (600 मी., असतत, महेंद्रगिरि 1,501 मी. OD व जिंदागड़ा/अरमा कोंडा 1,680–90 मी. AP, नल्लामला–वेलीकोंडा–पालकोंडा–नागरी–जवादी–शेवरॉय–शेषाचलम [तिरुपति])।"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -1764,7 +1764,7 @@
         "3. अंडमान–निकोबार: 10° चैनल, डंकन पैसेज, बैरन–नारकोंडम, सैडल पीक (732 मी.); 4. लक्षद्वीप (~32 वर्ग किमी, मालाबार निकट): एंड्रॉट (बड़ा), बित्रा (छोटा), मिनिकॉय (दक्षिणी), कन्नूर"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_transport_census_1796984927678.jpg",
+        "imageSrc": "/assets/flat/geo-india-transport-flat.png",
         "titleHindi": "भारत के राष्ट्रीय राजमार्ग, रेलवे जोन, जलमार्ग एवं जनगणना मानचित्र (4K एटलस)",
         "focusAreaLabel": "Transport, Ports & Census",
         "captionHindi": "स्वर्णिम चतुर्भुज (दिल्ली–मुंबई–चेन्नई–कोलकाता), उत्तर-दक्षिण व पूर्व-पश्चिम गलियारे, NW-1/NW-2, 13 प्रमुख बंदरगाह और जनसंख्या घनत्व।",
@@ -1842,7 +1842,7 @@
         "महान बनाम लघु व शिवालिक: महान हिमालय की औसत ऊँचाई 6,000 मी. और चौड़ाई 120–190 किमी है"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -1927,7 +1927,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -2007,7 +2007,7 @@
         }
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_soils_monsoon_1796984926038.jpg",
+        "imageSrc": "/assets/flat/geo-india-soils-flat.png",
         "titleHindi": "भारत की मृदा श्रेणियाँ, मानसून प्रवाह एवं प्रमुख कृषि क्षेत्र (4K एटलस)",
         "focusAreaLabel": "Soils, Monsoon & Crops",
         "captionHindi": "जलोढ़, काली (रेगुर), लाल-पीली, लैटेराइट, मरुस्थलीय व पर्वतीय मृदा क्षेत्रों सहित दक्षिण-पश्चिम और लौटते मानसून की दिशाएँ।",
@@ -2088,7 +2088,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_himalayas_plateaus_1796984925328.jpg",
+        "imageSrc": "/assets/flat/geo-india-himalayas-flat.png",
         "titleHindi": "भारत का भौतिक मानचित्र — हिमालय, दर्रे, पठार, घाट एवं द्वीप समूह (4K एटलस)",
         "focusAreaLabel": "India Physical Relief",
         "captionHindi": "ट्रांस-हिमालय (काराकोरम-लद्दाख-जास्कर), महान-लघु-शिवालिक हिमालय, प्रमुख दर्रे, अरावली, विंध्य-सतपुड़ा, दक्कन पठार व द्वीप समूह।",
@@ -2173,7 +2173,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -2229,7 +2229,7 @@
         "पैटलैंड क्षेत्र: छोटानागपुर के पश्चिमी भाग में स्थित समतल शीर्ष वाले उच्च पठारी खंड 'पैटलैंड श्रृंखला' के अंतर्गत गिने जाते हैं।"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -2300,7 +2300,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_himalayas_plateaus_1796984925328.jpg",
+        "imageSrc": "/assets/flat/geo-india-himalayas-flat.png",
         "titleHindi": "भारत का भौतिक मानचित्र — हिमालय, दर्रे, पठार, घाट एवं द्वीप समूह (4K एटलस)",
         "focusAreaLabel": "India Physical Relief",
         "captionHindi": "ट्रांस-हिमालय (काराकोरम-लद्दाख-जास्कर), महान-लघु-शिवालिक हिमालय, प्रमुख दर्रे, अरावली, विंध्य-सतपुड़ा, दक्कन पठार व द्वीप समूह।",
@@ -2372,7 +2372,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_soils_monsoon_1796984926038.jpg",
+        "imageSrc": "/assets/flat/geo-india-soils-flat.png",
         "titleHindi": "भारत की मृदा श्रेणियाँ, मानसून प्रवाह एवं प्रमुख कृषि क्षेत्र (4K एटलस)",
         "focusAreaLabel": "Soils, Monsoon & Crops",
         "captionHindi": "जलोढ़, काली (रेगुर), लाल-पीली, लैटेराइट, मरुस्थलीय व पर्वतीय मृदा क्षेत्रों सहित दक्षिण-पश्चिम और लौटते मानसून की दिशाएँ।",
@@ -2452,7 +2452,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -2539,7 +2539,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -2626,7 +2626,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_transport_census_1796984927678.jpg",
+        "imageSrc": "/assets/flat/geo-india-transport-flat.png",
         "titleHindi": "भारत के राष्ट्रीय राजमार्ग, रेलवे जोन, जलमार्ग एवं जनगणना मानचित्र (4K एटलस)",
         "focusAreaLabel": "Transport, Ports & Census",
         "captionHindi": "स्वर्णिम चतुर्भुज (दिल्ली–मुंबई–चेन्नई–कोलकाता), उत्तर-दक्षिण व पूर्व-पश्चिम गलियारे, NW-1/NW-2, 13 प्रमुख बंदरगाह और जनसंख्या घनत्व।",
@@ -2684,7 +2684,7 @@
         "Q. उत्तराखंड के सर्वोच्च शिखर, राष्ट्रीय उद्यान व ग्रीष्म चरागाह क्या हैं? उत्तर: नंदा देवी (7,816 मी.), फूलों की घाटी तथा बुग्याल (भोटिया जनजाति)।"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -2742,7 +2742,7 @@
         "लक्षद्वीप में 9° (लक्षद्वीप–मिनिकॉय), 8° (मिनिकॉय–मालदीव) व 11° (अमीनीदीवी–कन्नानोर)।"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_himalayas_plateaus_1796984925328.jpg",
+        "imageSrc": "/assets/flat/geo-india-himalayas-flat.png",
         "titleHindi": "भारत का भौतिक मानचित्र — हिमालय, दर्रे, पठार, घाट एवं द्वीप समूह (4K एटलस)",
         "focusAreaLabel": "India Physical Relief",
         "captionHindi": "ट्रांस-हिमालय (काराकोरम-लद्दाख-जास्कर), महान-लघु-शिवालिक हिमालय, प्रमुख दर्रे, अरावली, विंध्य-सतपुड़ा, दक्कन पठार व द्वीप समूह।",
@@ -2834,7 +2834,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -2921,7 +2921,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_soils_monsoon_1796984926038.jpg",
+        "imageSrc": "/assets/flat/geo-india-soils-flat.png",
         "titleHindi": "भारत की मृदा श्रेणियाँ, मानसून प्रवाह एवं प्रमुख कृषि क्षेत्र (4K एटलस)",
         "focusAreaLabel": "Soils, Monsoon & Crops",
         "captionHindi": "जलोढ़, काली (रेगुर), लाल-पीली, लैटेराइट, मरुस्थलीय व पर्वतीय मृदा क्षेत्रों सहित दक्षिण-पश्चिम और लौटते मानसून की दिशाएँ।",
@@ -3008,7 +3008,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_transport_census_1796984927678.jpg",
+        "imageSrc": "/assets/flat/geo-india-transport-flat.png",
         "titleHindi": "भारत के राष्ट्रीय राजमार्ग, रेलवे जोन, जलमार्ग एवं जनगणना मानचित्र (4K एटलस)",
         "focusAreaLabel": "Transport, Ports & Census",
         "captionHindi": "स्वर्णिम चतुर्भुज (दिल्ली–मुंबई–चेन्नई–कोलकाता), उत्तर-दक्षिण व पूर्व-पश्चिम गलियारे, NW-1/NW-2, 13 प्रमुख बंदरगाह और जनसंख्या घनत्व।",
@@ -3088,7 +3088,7 @@
         }
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_soils_monsoon_1796984926038.jpg",
+        "imageSrc": "/assets/flat/geo-india-soils-flat.png",
         "titleHindi": "भारत की मृदा श्रेणियाँ, मानसून प्रवाह एवं प्रमुख कृषि क्षेत्र (4K एटलस)",
         "focusAreaLabel": "Soils, Monsoon & Crops",
         "captionHindi": "जलोढ़, काली (रेगुर), लाल-पीली, लैटेराइट, मरुस्थलीय व पर्वतीय मृदा क्षेत्रों सहित दक्षिण-पश्चिम और लौटते मानसून की दिशाएँ।",
@@ -3175,7 +3175,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_himalayas_plateaus_1796984925328.jpg",
+        "imageSrc": "/assets/flat/geo-india-himalayas-flat.png",
         "titleHindi": "भारत का भौतिक मानचित्र — हिमालय, दर्रे, पठार, घाट एवं द्वीप समूह (4K एटलस)",
         "focusAreaLabel": "India Physical Relief",
         "captionHindi": "ट्रांस-हिमालय (काराकोरम-लद्दाख-जास्कर), महान-लघु-शिवालिक हिमालय, प्रमुख दर्रे, अरावली, विंध्य-सतपुड़ा, दक्कन पठार व द्वीप समूह।",
@@ -3231,7 +3231,7 @@
         "पर्यावरण व पृथ्वी दिवस त्रय: 22 मार्च = विश्व जल दिवस, 22 अप्रैल = पृथ्वी दिवस, तथा 22 मई = अंतर्राष्ट्रीय जैव विविधता दिवस (पश्चिमी घाट के UNESCO विश्व धरोहर 2012 संदर्भ से जुड़ा)।"
       ],
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_soils_monsoon_1796984926038.jpg",
+        "imageSrc": "/assets/flat/geo-india-soils-flat.png",
         "titleHindi": "भारत की मृदा श्रेणियाँ, मानसून प्रवाह एवं प्रमुख कृषि क्षेत्र (4K एटलस)",
         "focusAreaLabel": "Soils, Monsoon & Crops",
         "captionHindi": "जलोढ़, काली (रेगुर), लाल-पीली, लैटेराइट, मरुस्थलीय व पर्वतीय मृदा क्षेत्रों सहित दक्षिण-पश्चिम और लौटते मानसून की दिशाएँ।",
@@ -3303,7 +3303,7 @@
         ]
       },
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_earth_layers_landforms_1796984925956.jpg",
+        "imageSrc": "/assets/flat/geo-earth-layers-flat.png",
         "titleHindi": "भूगर्भ संरचना, प्लेट विवर्तनिकी एवं स्थलाकृति निर्माण मानचित्र (4K एटलस)",
         "focusAreaLabel": "Interior & Landforms",
         "captionHindi": "क्रस्ट-मेंटल-बाह्य/आंतरिक कोर, असांतत्य (मोहो-गुटेनबर्ग-लेहमैन), रिंग ऑफ फायर तथा नदी, हिमनद, कार्स्ट व पवन निर्मित स्थलाकृतियाँ।",
@@ -3364,7 +3364,7 @@
       ],
       "keyHighlight": "136 / 136 तथ्य सत्यापित · 42 स्लाइड्स · शत-प्रतिशत प्रतिलेख कवरेज पूर्ण",
       "realMap": {
-        "imageSrc": "/src/assets/images/geo_india_himalayas_plateaus_1796984925328.jpg",
+        "imageSrc": "/assets/flat/geo-india-himalayas-flat.png",
         "titleHindi": "भारत का भौतिक मानचित्र — हिमालय, दर्रे, पठार, घाट एवं द्वीप समूह (4K एटलस)",
         "focusAreaLabel": "India Physical Relief",
         "captionHindi": "ट्रांस-हिमालय (काराकोरम-लद्दाख-जास्कर), महान-लघु-शिवालिक हिमालय, प्रमुख दर्रे, अरावली, विंध्य-सतपुड़ा, दक्कन पठार व द्वीप समूह।",

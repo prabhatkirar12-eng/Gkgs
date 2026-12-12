@@ -20,6 +20,7 @@ import type {
 import { ClayToggle } from './ClayToggle';
 import { getSubjectTheme } from '../utils/subjectTheme';
 import { simplifyHindiText } from '../utils/easyHindi';
+import type { EffectiveDeviceLayout } from '../utils/readingLayout';
 import { PdfPyqUploader } from './PdfPyqUploader';
 
 interface LecturesViewProps {
@@ -37,6 +38,7 @@ interface LecturesViewProps {
   ) => void;
   onRemovePdfSource: (sourceId: string) => void;
   onOpenAskAi: (preset?: string) => void;
+  effectiveLayout: EffectiveDeviceLayout;
 }
 
 const SUBJECT_FILTERS: (SubjectCategory | 'All')[] = [
@@ -61,7 +63,9 @@ export function LecturesView({
   onAddParsedPdfQuestions,
   onRemovePdfSource,
   onOpenAskAi,
+  effectiveLayout,
 }: LecturesViewProps) {
+  const isAndroid = effectiveLayout === 'android';
   const [query, setQuery] = useState('');
   const [statusFilter, setStatusFilter] = useState<'all' | 'completed' | 'pending'>('all');
   const [showPdfPanel, setShowPdfPanel] = useState(false);
@@ -92,7 +96,13 @@ export function LecturesView({
   }, [manifest, selectedSubject, statusFilter, query, progress.completedLectures]);
 
   return (
-    <main className="max-w-[1280px] mx-auto px-4 sm:px-8 py-8 sm:py-10 space-y-8">
+    <main
+      className={`mx-auto ${
+        isAndroid
+          ? 'max-w-[460px] px-3.5 py-5 space-y-6'
+          : 'max-w-[1280px] px-4 sm:px-8 py-8 sm:py-10 space-y-8'
+      }`}
+    >
       {/* Header & Search Controls */}
       <motion.section
         initial={{ opacity: 0, y: 14 }}
@@ -289,7 +299,11 @@ export function LecturesView({
           </motion.button>
         </motion.div>
       ) : (
-        <section className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <section
+          className={`grid gap-5 ${
+            isAndroid ? 'grid-cols-1' : 'grid-cols-1 md:grid-cols-2 gap-6'
+          }`}
+        >
           {filteredLectures.map((lecture, idx) => {
             const theme = getSubjectTheme(lecture.subject);
             const isCompleted = progress.completedLectures.includes(lecture.lectureNumber);

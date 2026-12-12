@@ -100,7 +100,9 @@ export default defineConfig(() => {
               },
             },
             {
-              urlPattern: ({url}) => url.pathname.startsWith('/src/assets/'),
+              urlPattern: ({url}) =>
+                url.pathname.startsWith('/assets/flat/') ||
+                url.pathname.startsWith('/src/assets/'),
               handler: 'CacheFirst',
               options: {
                 cacheName: 'parmar-study-images',

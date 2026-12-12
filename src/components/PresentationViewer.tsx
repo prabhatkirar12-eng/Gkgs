@@ -32,6 +32,7 @@ import { GeographyRealMapStudio } from './GeographyRealMapStudio';
 import { PostmortemPyqStudio } from './PostmortemPyqStudio';
 import { getSubjectTheme } from '../utils/subjectTheme';
 import { simplifyHindiText, simplifySlide } from '../utils/easyHindi';
+import type { EffectiveDeviceLayout } from '../utils/readingLayout';
 
 interface PresentationViewerProps {
   deck: LectureDeck | null;
@@ -62,6 +63,7 @@ interface PresentationViewerProps {
   onRemovePdfSource: (sourceId: string) => void;
   onAddAiQuestions: (questions: PostmortemPyqQuestion[]) => void;
   onOpenAskAi: (preset?: string) => void;
+  effectiveLayout: EffectiveDeviceLayout;
 }
 
 const SLIDE_TYPE_LABEL_EASY: Record<LectureSlide['type'], string> = {
@@ -115,7 +117,9 @@ export function PresentationViewer({
   onRemovePdfSource,
   onAddAiQuestions,
   onOpenAskAi,
+  effectiveLayout,
 }: PresentationViewerProps) {
+  const isAndroid = effectiveLayout === 'android';
   const [viewerTab, setViewerTab] = useState<'slides' | 'pyq'>(initialTab);
   const [easyHindiMode, setEasyHindiMode] = useState(true);
   const [isFullscreen, setIsFullscreen] = useState(false);
@@ -323,7 +327,9 @@ export function PresentationViewer({
       className={
         isFullscreen
           ? 'fixed inset-0 z-50 bg-[#F8F3F5] overflow-y-auto px-4 sm:px-8 py-4 sm:py-6 flex flex-col justify-between gap-4'
-          : 'max-w-[1280px] mx-auto px-4 sm:px-8 py-6 sm:py-8 space-y-6'
+          : isAndroid
+            ? 'max-w-[460px] mx-auto px-3.5 py-4 space-y-5'
+            : 'max-w-[1280px] mx-auto px-4 sm:px-8 py-6 sm:py-8 space-y-6'
       }
       style={
         {
@@ -549,7 +555,11 @@ export function PresentationViewer({
       ) : (
         <>
           {/* Main Presentation Slide Stage */}
-          <section className="clay-slide-stage p-6 sm:p-10 space-y-6 overflow-x-clip">
+          <section
+            className={`clay-slide-stage space-y-6 overflow-x-clip ${
+              isAndroid ? 'p-4 sm:p-5' : 'p-6 sm:p-10'
+            }`}
+          >
             {/* Slide Meta Header + Live Progress Bar */}
             <div className="space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-3">
@@ -640,11 +650,15 @@ export function PresentationViewer({
                   <VisualSlideDiagram spec={activeSlide.diagram} />
                 )}
 
-                {/* Geography 4K Real Map + Interactive Point Flow */}
+                {/* Geography Flat Map + Interactive Point Flow */}
                 {activeSlide.realMap ? (
-                  <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+                  <div
+                    className={`grid gap-6 items-start ${
+                      isAndroid ? 'grid-cols-1' : 'grid-cols-1 lg:grid-cols-12'
+                    }`}
+                  >
                     {activeSlide.points && activeSlide.points.length > 0 && (
-                      <div className="lg:col-span-6 space-y-2.5">
+                      <div className={`space-y-2.5 ${isAndroid ? '' : 'lg:col-span-6'}`}>
                         <p className="font-hindi text-xs font-bold text-[#513342]">
                           किसी भी बिंदु पर क्लिक करें और नक्शे पर उसकी सही जगह देखें:
                         </p>
@@ -708,9 +722,11 @@ export function PresentationViewer({
 
                     <div
                       className={
-                        activeSlide.points && activeSlide.points.length > 0
-                          ? 'lg:col-span-6 lg:sticky lg:top-20'
-                          : 'lg:col-span-12'
+                        isAndroid
+                          ? 'order-first'
+                          : activeSlide.points && activeSlide.points.length > 0
+                            ? 'lg:col-span-6 lg:sticky lg:top-20'
+                            : 'lg:col-span-12'
                       }
                     >
                       <GeographyRealMapStudio
@@ -730,6 +746,7 @@ export function PresentationViewer({
                   activeSlide.points.length > 0 && (
                     <ul
                       className={
+                        !isAndroid &&
                         activeSlide.points.length >= 4 &&
                         activeSlide.points.every((p) => p.length <= 165)
                           ? 'grid grid-cols-1 md:grid-cols-2 gap-3.5'
@@ -746,7 +763,7 @@ export function PresentationViewer({
                             delay: Math.min(idx * 0.035, 0.25),
                           }}
                           whileHover={{ y: -2 }}
-                          className="clay-inset px-4 sm:px-5 py-3.5 font-hindi text-sm sm:text-[15.5px] leading-[1.72] text-[#25151E] flex items-start gap-3"
+                          className="clay-inset px-4 sm:px-5 py-3.5 reader-point-text text-[#25151E] flex items-start gap-3"
                         >
                           <span
                             className="font-mono-num text-xs font-extrabold pt-1 shrink-0"
