@@ -55,8 +55,16 @@ export default defineConfig(() => {
           ],
         },
         workbox: {
+          skipWaiting: true,
+          clientsClaim: true,
+          cleanupOutdatedCaches: true,
           globPatterns: ['**/*.{js,css,html,ico,png,svg,jpg,jpeg,webp,woff,woff2}'],
-          globIgnores: ['assets/aistudio/**', '**/assets/aistudio/**'],
+          globIgnores: [
+            'assets/aistudio/**',
+            '**/assets/aistudio/**',
+            'assets/wikimedia/**',
+            '**/assets/wikimedia/**',
+          ],
           maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
           navigateFallback: 'index.html',
           navigateFallbackDenylist: [/^\/api\//],
@@ -101,13 +109,14 @@ export default defineConfig(() => {
             },
             {
               urlPattern: ({url}) =>
+                url.pathname.startsWith('/assets/wikimedia/') ||
                 url.pathname.startsWith('/assets/flat/') ||
                 url.pathname.startsWith('/src/assets/'),
               handler: 'CacheFirst',
               options: {
                 cacheName: 'parmar-study-images',
                 expiration: {
-                  maxEntries: 32,
+                  maxEntries: 180,
                   maxAgeSeconds: 60 * 60 * 24 * 90,
                 },
                 cacheableResponse: {statuses: [0, 200]},
@@ -128,9 +137,7 @@ export default defineConfig(() => {
           ],
         },
         devOptions: {
-          enabled: true,
-          type: 'module',
-          navigateFallback: 'index.html',
+          enabled: false,
         },
       }),
       // Copies src/assets into dist/ so root-relative URLs like

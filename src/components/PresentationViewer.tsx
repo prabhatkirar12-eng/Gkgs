@@ -28,10 +28,14 @@ import type {
 } from '../types/lecture';
 import { ClayToggle } from './ClayToggle';
 import { VisualSlideDiagram } from './VisualSlideDiagram';
+import { SlideRealVisualStage } from './SlideRealVisualStage';
 import { GeographyRealMapStudio } from './GeographyRealMapStudio';
+import { SlideMemoryMap } from './SlideMemoryMap';
+import { SlideStorytellerBar } from './SlideStorytellerBar';
 import { PostmortemPyqStudio } from './PostmortemPyqStudio';
 import { getSubjectTheme } from '../utils/subjectTheme';
 import { simplifyHindiText, simplifySlide } from '../utils/easyHindi';
+import { resolveSlideVisual } from '../utils/slideVisualResolver';
 import type { EffectiveDeviceLayout } from '../utils/readingLayout';
 
 interface PresentationViewerProps {
@@ -378,7 +382,7 @@ export function PresentationViewer({
                 setSlideDir(1);
                 onSelectLecture(Number(e.target.value));
               }}
-              className="clay-inset px-3 py-2 font-hindi text-xs font-bold text-[#25151E] max-w-[260px] truncate cursor-pointer focus:outline-2"
+              className="clay-inset px-3 py-2 font-hindi text-xs font-bold text-[#25151E] w-full sm:w-auto sm:max-w-[260px] truncate cursor-pointer focus:outline-2"
             >
               {manifest.map((item) => (
                 <option key={item.lectureNumber} value={item.lectureNumber}>
@@ -397,7 +401,7 @@ export function PresentationViewer({
                   );
                   if (found) jumpToSlide(found.firstSlide);
                 }}
-                className="clay-inset px-3 py-2 text-xs font-semibold font-hindi text-[#25151E] max-w-[250px] truncate cursor-pointer focus:outline-2"
+                className="clay-inset px-3 py-2 text-xs font-semibold font-hindi text-[#25151E] w-full sm:w-auto sm:max-w-[250px] truncate cursor-pointer focus:outline-2"
               >
                 {topicJumpTargets.map((t) => (
                   <option key={t.rawTopic} value={t.rawTopic}>
@@ -408,7 +412,7 @@ export function PresentationViewer({
             )}
           </div>
 
-          <div className="flex flex-wrap items-center gap-3 shrink-0">
+          <div className="flex flex-wrap items-center gap-2.5 sm:gap-3 w-full xl:w-auto min-w-0">
             <ClayToggle
               id="viewer-easy-hindi-toggle"
               checked={easyHindiMode}
@@ -645,12 +649,44 @@ export function PresentationViewer({
                   )}
                 </div>
 
-                {/* Slide Diagram */}
+                {/* AI Slide Storyteller — Indian Hindi Female Voice Narration of All Slide Points */}
+                <SlideStorytellerBar
+                  deck={deck}
+                  slide={activeSlide}
+                  easyHindiMode={easyHindiMode}
+                  theme={theme}
+                />
+
+                {/* Slide Real Visual Stage / Diagram Showcase */}
                 {activeSlide.diagram && !activeSlide.realMap && (
-                  <VisualSlideDiagram spec={activeSlide.diagram} />
+                  <VisualSlideDiagram
+                    spec={activeSlide.diagram}
+                    subject={deck.subject}
+                    slideNumber={activeSlide.slideNumber}
+                    slideTitle={activeSlide.title}
+                    slideTopic={activeSlide.topic}
+                    slidePoints={activeSlide.points}
+                    accentHex={theme.accentHex}
+                  />
                 )}
 
-                {/* Geography Flat Map + Interactive Point Flow */}
+                {!activeSlide.diagram && !activeSlide.realMap && (
+                  <SlideRealVisualStage
+                    visual={resolveSlideVisual(deck.subject, activeSlide)}
+                    accentHex={theme.accentHex}
+                  />
+                )}
+
+                {/* Visual Memory Map (Mind Map / Timeline Flow / Comparison Map) for Easy Memorization */}
+                {!activeSlide.realMap && (
+                  <SlideMemoryMap
+                    slide={activeSlide}
+                    theme={theme}
+                    onAskAboutNode={(q) => onOpenAskAi(q)}
+                  />
+                )}
+
+                {/* Geography 4K Real Visual + Pin Map + Interactive Point Flow */}
                 {activeSlide.realMap ? (
                   <div
                     className={`grid gap-6 items-start ${
@@ -731,6 +767,7 @@ export function PresentationViewer({
                     >
                       <GeographyRealMapStudio
                         spec={activeSlide.realMap}
+                        realVisual={resolveSlideVisual(deck.subject, activeSlide)}
                         activePointIndex={activeMapPointIndex}
                         onSelectPointIndex={setActiveMapPointIndex}
                         onAskAboutPin={(pinLabel, noteHindi) =>
@@ -738,6 +775,14 @@ export function PresentationViewer({
                             `भूगोल नक्शे के इस बिंदु "${pinLabel}" (${noteHindi}) को आसान हिंदी में समझाएँ।`
                           )
                         }
+                      />
+                    </div>
+                    <div className={isAndroid ? '' : 'lg:col-span-12'}>
+                      <SlideMemoryMap
+                        slide={activeSlide}
+                        theme={theme}
+                        onSelectPointIndex={setActiveMapPointIndex}
+                        onAskAboutNode={(q) => onOpenAskAi(q)}
                       />
                     </div>
                   </div>

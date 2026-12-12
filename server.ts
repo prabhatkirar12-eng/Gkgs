@@ -728,6 +728,237 @@ async function startServer() {
     }
   });
 
+  // Dedicated v1beta Gemini client for Text-to-Speech (required for speechMetadata & speechConfig)
+  const ttsApiKey = process.env.GEMINI_API_KEY?.trim();
+  const ttsAi =
+    ttsApiKey && ttsApiKey !== 'MY_GEMINI_API_KEY'
+      ? new GoogleGenAI({
+          apiKey: ttsApiKey,
+          apiVersion: 'v1beta',
+          httpOptions: { headers: { 'User-Agent': 'aistudio-build' } },
+        })
+      : null;
+
+  app.post('/api/slide-storyteller/script', async (req: Request, res: Response) => {
+    try {
+      const body = (req.body ?? {}) as { slideContext?: unknown };
+      const rawCtx =
+        body.slideContext && typeof body.slideContext === 'object' && !Array.isArray(body.slideContext)
+          ? (body.slideContext as Record<string, unknown>)
+          : null;
+      const slideContext = sanitizeSlideContext(rawCtx);
+
+      if (!slideContext || !slideContext.title) {
+        res.status(400).json({ error: 'कहानी सुनाने के लिए स्लाइड की जानकारी अधूरी है।' });
+        return;
+      }
+
+      const apiKey = process.env.GEMINI_API_KEY?.trim();
+      if (!apiKey || apiKey === 'MY_GEMINI_API_KEY') {
+        res.status(503).json({
+          error: 'GEMINI_API_KEY सेट नहीं है। कृपया AI Studio Secrets में GEMINI_API_KEY जोड़ें।',
+        });
+        return;
+      }
+
+      const extraSections: string[] = [];
+      if (rawCtx && Array.isArray(rawCtx.timeline)) {
+        const events = rawCtx.timeline
+          .slice(0, 12)
+          .map((ev) => {
+            const rec = (ev && typeof ev === 'object' ? ev : {}) as Record<string, unknown>;
+            return `${sanitizeString(rec.date, 60)}: ${sanitizeString(rec.title, 120)} — ${sanitizeString(rec.detail, 240)}`;
+          })
+          .filter(Boolean);
+        if (events.length > 0) {
+          extraSections.push('समयरेखा घटनाएँ:\n' + events.join('\n'));
+        }
+      }
+      if (rawCtx && Array.isArray(rawCtx.personalities)) {
+        const people = rawCtx.personalities
+          .slice(0, 10)
+          .map((p) => {
+            const rec = (p && typeof p === 'object' ? p : {}) as Record<string, unknown>;
+            return `${sanitizeString(rec.name, 80)} (${sanitizeString(rec.role, 80)}): ${sanitizeString(rec.contribution, 240)}`;
+          })
+          .filter(Boolean);
+        if (people.length > 0) {
+          extraSections.push('प्रमुख व्यक्तित्व:\n' + people.join('\n'));
+        }
+      }
+      if (rawCtx && rawCtx.table && typeof rawCtx.table === 'object') {
+        const tbl = rawCtx.table as Record<string, unknown>;
+        const headers = Array.isArray(tbl.headers)
+          ? tbl.headers.map((h) => sanitizeString(h, 60)).join(' | ')
+          : '';
+        const rows = Array.isArray(tbl.rows)
+          ? tbl.rows
+              .slice(0, 10)
+              .map((r) => (Array.isArray(r) ? r.map((c) => sanitizeString(c, 120)).join(' — ') : ''))
+              .filter(Boolean)
+          : [];
+        if (rows.length > 0) {
+          extraSections.push(`तुलना तालिका (${headers}):\n` + rows.join('\n'));
+        }
+      }
+      if (rawCtx && Array.isArray(rawCtx.pyqs)) {
+        const pyqItems = rawCtx.pyqs
+          .slice(0, 8)
+          .map((q, idx) => {
+            const rec = (q && typeof q === 'object' ? q : {}) as Record<string, unknown>;
+            const question = sanitizeString(rec.question, 240);
+            const answer = sanitizeString(rec.answer, 140);
+            const explanation = sanitizeString(rec.explanation, 240);
+            return question ? `प्रश्न ${idx + 1}: ${question} | उत्तर: ${answer} (${explanation})` : '';
+          })
+          .filter(Boolean);
+        if (pyqItems.length > 0) {
+          extraSections.push('परीक्षा प्रश्न (PYQ):\n' + pyqItems.join('\n'));
+        }
+      }
+
+      const ai = new GoogleGenAI({
+        apiKey,
+        httpOptions: { headers: { 'User-Agent': 'aistudio-build' } },
+      });
+
+      const fullSlideBlock = [
+        formatSlideContextBlock(slideContext),
+        ...extraSections,
+      ].join('\n\n');
+
+      const prompt = [
+        fullSlideBlock,
+        '',
+        'इस पूरी स्लाइड के हर एक बिंदु (points, तालिका, समयरेखा, मुख्य बात और परीक्षा ट्रिक) को शामिल करते हुए एक भारतीय महिला शिक्षिका के रूप में दिलचस्प, सरल बोलचाल की हिंदी में "कहानी-अंदाज़ व्याख्या (Storyteller Narration)" तैयार करें।',
+        'नियम:',
+        '1. स्लाइड का एक भी मुख्य बिंदु या वर्ष/अनुच्छेद/नाम छूटने न पाए — सभी बिंदुओं को एक जुड़ी हुई कहानी की तरह क्रम से सुनाएँ।',
+        '2. भाषा बिल्कुल आसान, आत्मीय और भारतीय हिंदी बोलचाल जैसी हो ("नमस्ते विद्यार्थियों", "अब ध्यान से सुनिए", "इसे ऐसे याद रखिए...")। कोई कठिन संस्कृतनिष्ठ शब्द न रखें।',
+        '3. बोलने में स्वाभाविक विराम (पूर्ण विराम और अल्पविराम) रखें ताकि महिला आवाज़ में सुनने पर बिल्कुल प्राकृतिक लगे। लंबाई लगभग 150 से 260 शब्द रखें।',
+        '4. केवल वैध JSON ऑब्जेक्ट लौटाएँ:',
+        '{ "storyScript": "...", "memoryHook": "1-2 पंक्तियों में याद रखने का छोटा सूत्र" }',
+      ].join('\n');
+
+      const response = await generateWithResilience(
+        ai,
+        [{ role: 'user', parts: [{ text: prompt }] }],
+        'आप एक अनुभवी, आत्मीय भारतीय महिला GK/GS शिक्षिका (Storyteller) हैं जो विद्यार्थियों को कठिन तथ्य कहानी और ट्रिक के रूप में आसान हिंदी में याद कराती हैं। हमेशा वैध JSON लौटाएँ।',
+        true
+      );
+
+      const rawText = (response.text ?? '').trim();
+      const cleaned = rawText.replace(/^```(?:json)?\s*/i, '').replace(/```$/i, '').trim();
+      let storyScript = '';
+      let memoryHook = '';
+      try {
+        const parsed = JSON.parse(cleaned) as { storyScript?: unknown; memoryHook?: unknown };
+        storyScript = sanitizeString(parsed.storyScript, 3200);
+        memoryHook = sanitizeString(parsed.memoryHook, 320);
+      } catch {
+        storyScript = sanitizeString(cleaned, 3200);
+      }
+
+      if (!storyScript) {
+        res.status(502).json({ error: 'स्टोरीटेलर स्क्रिप्ट तैयार नहीं हो सकी। कृपया पुनः प्रयास करें।' });
+        return;
+      }
+
+      res.json({ storyScript, memoryHook });
+    } catch (err: unknown) {
+      handleApiError(res, err, '/api/slide-storyteller/script');
+    }
+  });
+
+  app.post('/api/slide-storyteller/audio', async (req: Request, res: Response) => {
+    try {
+      const body = (req.body ?? {}) as { text?: unknown };
+      const text = sanitizeString(body.text, 3400);
+      if (!text) {
+        res.status(400).json({ error: 'आवाज़ बनाने के लिए पाठ खाली है।' });
+        return;
+      }
+
+      const activeKey = process.env.GEMINI_API_KEY?.trim();
+      if (!activeKey || activeKey === 'MY_GEMINI_API_KEY') {
+        res.status(503).json({
+          error: 'GEMINI_API_KEY सेट नहीं है। कृपया AI Studio Secrets में GEMINI_API_KEY जोड़ें।',
+        });
+        return;
+      }
+
+      const client =
+        ttsAi ??
+        new GoogleGenAI({
+          apiKey: activeKey,
+          apiVersion: 'v1beta',
+          httpOptions: { headers: { 'User-Agent': 'aistudio-build' } },
+        });
+
+      const ttsAttempts: { model: string; delayBeforeMs: number }[] = [
+        { model: 'gemini-3.8-flash-lite-tts', delayBeforeMs: 0 },
+        { model: 'gemini-3.8-flash-lite-tts', delayBeforeMs: 650 },
+        { model: 'gemini-3.8-flash-tts', delayBeforeMs: 400 },
+      ];
+
+      let base64Audio: string | undefined;
+      let lastError: unknown;
+      for (const attempt of ttsAttempts) {
+        if (attempt.delayBeforeMs > 0) {
+          await sleep(attempt.delayBeforeMs);
+        }
+        try {
+          const ttsRes = await client.models.generateContent({
+            model: attempt.model,
+            contents: [
+              {
+                role: 'user',
+                parts: [
+                  {
+                    text,
+                    speechMetadata: {
+                      style:
+                        'Warm, gentle Indian female teacher speaking clear Hindi with a natural Indian Hindi accent, expressive storytelling rhythm, and encouraging classroom tone',
+                    },
+                  },
+                ],
+              },
+            ],
+            config: {
+              responseModalities: ['AUDIO'],
+              speechConfig: {
+                voiceConfig: {
+                  prebuiltVoiceConfig: { voiceName: 'Kore' },
+                },
+              },
+            },
+          });
+
+          const data = ttsRes.candidates?.[0]?.content?.parts?.[0]?.inlineData?.data;
+          if (data) {
+            base64Audio = data;
+            break;
+          }
+        } catch (err) {
+          lastError = err;
+          const status = getErrorStatus(err);
+          if (status !== 503 && status !== 429 && status !== 500 && status !== 404) {
+            throw err;
+          }
+        }
+      }
+
+      if (!base64Audio) {
+        if (lastError) throw lastError;
+        res.status(502).json({ error: 'हिंदी महिला आवाज़ ऑडियो तैयार नहीं हो पाया।' });
+        return;
+      }
+
+      res.json({ audioBase64: base64Audio, mimeType: 'audio/wav' });
+    } catch (err: unknown) {
+      handleApiError(res, err, '/api/slide-storyteller/audio');
+    }
+  });
+
   if (process.env.NODE_ENV !== 'production') {
     const { createServer: createViteServer } = await import('vite');
     const vite = await createViteServer({

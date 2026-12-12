@@ -1,6 +1,13 @@
+import wikimediaCatalog from '../data/wikimediaSlideCatalog.json';
 import type { LectureDeck } from '../types/lecture';
 
 export const TOTAL_COURSE_LECTURES = 34;
+
+const WIKIMEDIA_LOCAL_URLS: string[] = Object.values(
+  wikimediaCatalog as Record<string, { localSrc?: string }>
+)
+  .map((entry) => entry.localSrc)
+  .filter((src): src is string => Boolean(src));
 
 export const OFFLINE_IMAGE_URLS: string[] = [
   '/assets/flat/hero-study-flat.png',
@@ -17,6 +24,13 @@ export const OFFLINE_IMAGE_URLS: string[] = [
   '/assets/flat/geo-india-soils-flat.png',
   '/assets/flat/geo-india-transport-flat.png',
   '/assets/flat/geo-world-winds-flat.png',
+  '/src/assets/images/slide_polity_heritage_1797068234885.jpg',
+  '/src/assets/images/slide_history_monuments_1797068236736.jpg',
+  '/src/assets/images/slide_geography_landscape_1797068237119.jpg',
+  '/src/assets/images/slide_economics_india_1797068236587.jpg',
+  '/src/assets/images/slide_culture_temple_1797068239775.jpg',
+  '/src/assets/images/slide_science_lab_1797068237621.jpg',
+  ...WIKIMEDIA_LOCAL_URLS,
 ];
 
 export type InstallPlatformMode =
